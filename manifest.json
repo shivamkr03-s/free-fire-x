@@ -1,5 +1,5 @@
 {
-  "entry": "/web-assets/apex-client-ecd6e327ba172252.js",
+  "entry": "/web-assets/apex-client-045a45f8aa00e958.js",
   "css": "/web-assets/apex-client-03e5a964ecc13b84.css",
   "models": {
     "studio": "/web-assets/phantom-studio-95603c22ca9df1f6.glb",
@@ -16,6 +16,8 @@
     "ph-facade-windows.glb": "/web-assets/ph-facade-windows-f20678ebabd7411f.glb",
     "transport-aircraft.glb": "/web-assets/transport-aircraft-dac30a7a93e170df.glb",
     "companion-fox.glb": "/web-assets/companion-fox-12e244cb17b584af.glb",
+    "companion-robot.glb": "/web-assets/companion-robot-1dad86ab4b3732b3.glb",
+    "companion-falcon.glb": "/web-assets/companion-falcon-38501278e364a9e9.glb",
     "vehicle-pickup-detail.glb": "/web-assets/vehicle-pickup-detail-bfb9651dd47eef93.glb",
     "vehicle-pickup-small.glb": "/web-assets/vehicle-pickup-small-d5397670f6691b2b.glb",
     "vehicle-moto-detail.glb": "/web-assets/vehicle-moto-detail-5fa7095de2fb5101.glb",
@@ -24,10 +26,18 @@
     "landmark-shop.glb": "/web-assets/landmark-shop-de2f1e0804219919.glb",
     "city-apartment.glb": "/web-assets/city-apartment-a2ce2453f266d504.glb",
     "city-tenant.glb": "/web-assets/city-tenant-1273ef2a7431747a.glb",
+    "cottage-door.glb": "/web-assets/cottage-door-1b58d4b171941767.glb",
+    "cottage-floor.glb": "/web-assets/cottage-floor-100672e724076d9e.glb",
+    "cottage-cabinet.glb": "/web-assets/cottage-cabinet-99e45f382de99a1c.glb",
+    "cottage-bed.glb": "/web-assets/cottage-bed-b2ab44c92a8fcdc2.glb",
     "cargo-container.glb": "/web-assets/cargo-container-d788b23e43c209fa.glb",
     "lobby-floodlight.glb": "/web-assets/lobby-floodlight-6247d3a241af7135.glb",
     "assets/characters/field-operator.glb": "/web-assets/field-operator-63843bef822fc491.glb",
     "assets/characters/coast-ranger.glb": "/web-assets/coast-ranger-cb7dc02906c7bff7.glb",
-    "assets/characters/female-operator.glb": "/web-assets/female-operator-17e772b45fcbbe3c.glb"
+    "assets/characters/female-operator.glb": "/web-assets/female-operator-17e772b45fcbbe3c.glb",
+    "assets/characters/breacher-operator.glb": "/web-assets/breacher-operator-19872c302d8d2a6a.glb",
+    "assets/characters/scout-operator.glb": "/web-assets/scout-operator-50174e9c804d25e3.glb",
+    "assets/characters/commander-operator.glb": "/web-assets/commander-operator-fe4952b12cb4a8ea.glb",
+    "assets/characters/female-ranger.glb": "/web-assets/female-ranger-835afe6c18212be9.glb"
   }
 }
