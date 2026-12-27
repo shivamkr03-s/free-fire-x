@@ -1,6 +1,6 @@
 {
-  "entry": "/web-assets/apex-client-0db2971a8862cff8.js",
-  "css": "/web-assets/apex-client-899b8ae61e46669c.css",
+  "entry": "/web-assets/apex-client-b70bcf99b8be3f83.js",
+  "css": "/web-assets/apex-client-ff8f1d477de2cad3.css",
   "models": {
     "studio": "/web-assets/phantom-studio-07c3fe85b3ed8e65.glb",
     "field": "/web-assets/phantom-field-1f81b786fe2bd426.glb"
@@ -29,6 +29,8 @@
     "landmark-shop.glb": "/web-assets/landmark-shop-de2f1e0804219919.glb",
     "city-apartment.glb": "/web-assets/city-apartment-a2ce2453f266d504.glb",
     "city-tenant.glb": "/web-assets/city-tenant-1273ef2a7431747a.glb",
+    "rail-track.glb": "/web-assets/rail-track-5b154147c6fc70d4.glb",
+    "rail-platform.glb": "/web-assets/rail-platform-effcfa78d3d93c9c.glb",
     "cottage-door.glb": "/web-assets/cottage-door-1b58d4b171941767.glb",
     "cottage-floor.glb": "/web-assets/cottage-floor-100672e724076d9e.glb",
     "cottage-cabinet.glb": "/web-assets/cottage-cabinet-99e45f382de99a1c.glb",
