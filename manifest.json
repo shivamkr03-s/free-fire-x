@@ -1,9 +1,9 @@
 {
-  "entry": "/web-assets/apex-client-6b8f27852d8e03ed.js",
-  "css": "/web-assets/apex-client-03e5a964ecc13b84.css",
+  "entry": "/web-assets/apex-client-9ce1821152429ca4.js",
+  "css": "/web-assets/apex-client-4b682fcaf8dc872b.css",
   "models": {
-    "studio": "/web-assets/phantom-studio-95603c22ca9df1f6.glb",
-    "field": "/web-assets/phantom-field-aa20890e337626ea.glb"
+    "studio": "/web-assets/phantom-studio-07c3fe85b3ed8e65.glb",
+    "field": "/web-assets/phantom-field-1f81b786fe2bd426.glb"
   },
   "assets": {
     "oasis-cinematic.jpg": "/web-assets/oasis-cinematic-7e415a8b09769a8e.jpg",
@@ -11,6 +11,9 @@
     "ph-diff.jpg": "/web-assets/ph-diff-e4026267d4f2e71e.jpg",
     "ph-normal.jpg": "/web-assets/ph-normal-80729ede53d682d6.jpg",
     "ph-rough.jpg": "/web-assets/ph-rough-ec42ecf6d28d6efe.jpg",
+    "fort-stone-diff.jpg": "/web-assets/fort-stone-diff-a0850353c69b7868.jpg",
+    "fort-stone-normal.jpg": "/web-assets/fort-stone-normal-eef2387b3956c2d1.jpg",
+    "fort-stone-rough.jpg": "/web-assets/fort-stone-rough-f4dd3817ad144142.jpg",
     "ph-rock-face.glb": "/web-assets/ph-rock-face-124b3f20285107b1.glb",
     "ph-foliage-cluster.png": "/web-assets/ph-foliage-cluster-20249b66e687b55d.png",
     "ph-facade-windows.glb": "/web-assets/ph-facade-windows-f20678ebabd7411f.glb",
