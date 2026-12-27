@@ -1,0 +1,22 @@
+{
+  "entry": "/web-assets/apex-client-e79f63295b3cd91f.js",
+  "css": "/web-assets/apex-client-a7ea5a7beb5a4390.css",
+  "models": {
+    "studio": "/web-assets/phantom-studio-95603c22ca9df1f6.glb",
+    "field": "/web-assets/phantom-field-aa20890e337626ea.glb"
+  },
+  "assets": {
+    "oasis-cinematic.jpg": "/web-assets/oasis-cinematic-7e415a8b09769a8e.jpg",
+    "terrain-cinematic.jpg": "/web-assets/terrain-cinematic-eb84a8e3fdd2dbcb.jpg",
+    "ph-diff.jpg": "/web-assets/ph-diff-e4026267d4f2e71e.jpg",
+    "ph-normal.jpg": "/web-assets/ph-normal-80729ede53d682d6.jpg",
+    "ph-rough.jpg": "/web-assets/ph-rough-ec42ecf6d28d6efe.jpg",
+    "ph-rock-face.glb": "/web-assets/ph-rock-face-124b3f20285107b1.glb",
+    "ph-foliage-cluster.png": "/web-assets/ph-foliage-cluster-20249b66e687b55d.png",
+    "ph-facade-windows.glb": "/web-assets/ph-facade-windows-f20678ebabd7411f.glb",
+    "transport-aircraft.glb": "/web-assets/transport-aircraft-dac30a7a93e170df.glb",
+    "assets/characters/field-operator.glb": "/web-assets/field-operator-63843bef822fc491.glb",
+    "assets/characters/coast-ranger.glb": "/web-assets/coast-ranger-cb7dc02906c7bff7.glb",
+    "assets/characters/female-operator.glb": "/web-assets/female-operator-17e772b45fcbbe3c.glb"
+  }
+}
