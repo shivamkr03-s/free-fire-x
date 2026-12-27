@@ -1,6 +1,6 @@
 {
-  "entry": "/web-assets/apex-client-fa0c635d3342b123.js",
-  "css": "/web-assets/apex-client-09038ae9b8902717.css",
+  "entry": "/web-assets/apex-client-ecd6e327ba172252.js",
+  "css": "/web-assets/apex-client-03e5a964ecc13b84.css",
   "models": {
     "studio": "/web-assets/phantom-studio-95603c22ca9df1f6.glb",
     "field": "/web-assets/phantom-field-aa20890e337626ea.glb"
@@ -22,6 +22,8 @@
     "vehicle-moto-small.glb": "/web-assets/vehicle-moto-small-33c23a4b0cc8096b.glb",
     "landmark-workshop.glb": "/web-assets/landmark-workshop-d7234e167a13ff21.glb",
     "landmark-shop.glb": "/web-assets/landmark-shop-de2f1e0804219919.glb",
+    "city-apartment.glb": "/web-assets/city-apartment-a2ce2453f266d504.glb",
+    "city-tenant.glb": "/web-assets/city-tenant-1273ef2a7431747a.glb",
     "cargo-container.glb": "/web-assets/cargo-container-d788b23e43c209fa.glb",
     "lobby-floodlight.glb": "/web-assets/lobby-floodlight-6247d3a241af7135.glb",
     "assets/characters/field-operator.glb": "/web-assets/field-operator-63843bef822fc491.glb",
