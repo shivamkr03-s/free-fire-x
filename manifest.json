@@ -1,11 +1,12 @@
 {
-  "entry": "/web-assets/apex-client-3462eea431685949.js",
-  "css": "/web-assets/apex-client-7f412ccf1ce8dac4.css",
+  "entry": "/web-assets/apex-client-2816ea1b4b0347db.js",
+  "css": "/web-assets/apex-client-b9b67dc9ee599fac.css",
   "models": {
     "studio": "/web-assets/phantom-studio-07c3fe85b3ed8e65.glb",
     "field": "/web-assets/phantom-field-1f81b786fe2bd426.glb"
   },
   "assets": {
+    "outdoor-sky.hdr": "/web-assets/outdoor-sky-7fbcb159ce96f424.hdr",
     "oasis-cinematic.jpg": "/web-assets/oasis-cinematic-7e415a8b09769a8e.jpg",
     "terrain-cinematic.jpg": "/web-assets/terrain-cinematic-eb84a8e3fdd2dbcb.jpg",
     "ph-diff.jpg": "/web-assets/ph-diff-e4026267d4f2e71e.jpg",
@@ -19,6 +20,7 @@
     "industrial-steel-rough.jpg": "/web-assets/industrial-steel-rough-a75f78d1bc021f04.jpg",
     "ph-rock-face.glb": "/web-assets/ph-rock-face-124b3f20285107b1.glb",
     "ph-foliage-cluster.png": "/web-assets/ph-foliage-cluster-20249b66e687b55d.png",
+    "solar-farm-panel.glb": "/web-assets/solar-farm-panel-dcde4480fd3eaf1d.glb",
     "forest-bark.jpg": "/web-assets/forest-bark-994e189fb4b7fa16.jpg",
     "forest-aspen.glb": "/web-assets/forest-aspen-ee93f2e3a6ef1c7f.glb",
     "forest-fern.glb": "/web-assets/forest-fern-fcb07b8bac56f326.glb",
