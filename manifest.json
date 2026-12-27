@@ -1,6 +1,6 @@
 {
-  "entry": "/web-assets/apex-client-fac7b2f9f5421238.js",
-  "css": "/web-assets/apex-client-a7ea5a7beb5a4390.css",
+  "entry": "/web-assets/apex-client-d3669436924e85bf.js",
+  "css": "/web-assets/apex-client-20f5131d7cf6df36.css",
   "models": {
     "studio": "/web-assets/phantom-studio-95603c22ca9df1f6.glb",
     "field": "/web-assets/phantom-field-aa20890e337626ea.glb"
@@ -18,6 +18,8 @@
     "companion-fox.glb": "/web-assets/companion-fox-12e244cb17b584af.glb",
     "vehicle-pickup-detail.glb": "/web-assets/vehicle-pickup-detail-bfb9651dd47eef93.glb",
     "vehicle-pickup-small.glb": "/web-assets/vehicle-pickup-small-d5397670f6691b2b.glb",
+    "vehicle-moto-detail.glb": "/web-assets/vehicle-moto-detail-5fa7095de2fb5101.glb",
+    "vehicle-moto-small.glb": "/web-assets/vehicle-moto-small-33c23a4b0cc8096b.glb",
     "landmark-workshop.glb": "/web-assets/landmark-workshop-d7234e167a13ff21.glb",
     "landmark-shop.glb": "/web-assets/landmark-shop-de2f1e0804219919.glb",
     "cargo-container.glb": "/web-assets/cargo-container-d788b23e43c209fa.glb",
