@@ -1,5 +1,5 @@
 {
-  "entry": "/web-assets/apex-client-e79f63295b3cd91f.js",
+  "entry": "/web-assets/apex-client-16bbe8d2145297d3.js",
   "css": "/web-assets/apex-client-a7ea5a7beb5a4390.css",
   "models": {
     "studio": "/web-assets/phantom-studio-95603c22ca9df1f6.glb",
@@ -15,6 +15,7 @@
     "ph-foliage-cluster.png": "/web-assets/ph-foliage-cluster-20249b66e687b55d.png",
     "ph-facade-windows.glb": "/web-assets/ph-facade-windows-f20678ebabd7411f.glb",
     "transport-aircraft.glb": "/web-assets/transport-aircraft-dac30a7a93e170df.glb",
+    "companion-fox.glb": "/web-assets/companion-fox-12e244cb17b584af.glb",
     "assets/characters/field-operator.glb": "/web-assets/field-operator-63843bef822fc491.glb",
     "assets/characters/coast-ranger.glb": "/web-assets/coast-ranger-cb7dc02906c7bff7.glb",
     "assets/characters/female-operator.glb": "/web-assets/female-operator-17e772b45fcbbe3c.glb"
