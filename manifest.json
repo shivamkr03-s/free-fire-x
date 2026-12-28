@@ -1,16 +1,18 @@
 {
   "build": {
     "version": "V4 Visual Preview",
-    "buildId": "be9ee955e14403c6",
-    "sourceCommit": "f1dcaaada198b8cb49203594d7a3a38e3f539c65"
+    "buildId": "ba263ad92efc1bff",
+    "sourceCommit": "e1dcd6095e3fe128efbfe952e04ee32ba1700b8c"
   },
-  "entry": "/web-assets/apex-client-ee17e8620191cbc8.js",
-  "css": "/web-assets/apex-client-e234520f4d1a8c25.css",
+  "entry": "/web-assets/apex-client-9820fc1808d5c28f.js",
+  "css": "/web-assets/apex-client-2f6c1a96de405c56.css",
   "models": {
     "studio": "/web-assets/phantom-studio-07c3fe85b3ed8e65.glb",
     "field": "/web-assets/phantom-field-1f81b786fe2bd426.glb"
   },
   "assets": {
+    "arctic-specter-preview.jpg": "/web-assets/arctic-specter-preview-f2e4b8cfa4cd4890.jpg",
+    "assets/characters/arctic-specter.glb": "/web-assets/arctic-specter-b5538ee931df1b9e.glb",
     "operator-portraits.jpg": "/web-assets/operator-portraits-e1939dad45626df6.jpg",
     "outdoor-sky.hdr": "/web-assets/outdoor-sky-7fbcb159ce96f424.hdr",
     "oasis-cinematic.jpg": "/web-assets/oasis-cinematic-7e415a8b09769a8e.jpg",
