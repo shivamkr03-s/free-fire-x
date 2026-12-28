@@ -1,10 +1,10 @@
 {
   "build": {
     "version": "V4 Visual Preview",
-    "buildId": "47601b787d6d6438",
-    "sourceCommit": "cb46223f0a1d5e600d114b44fcdacd36ac2ff4e6"
+    "buildId": "093f2e5f6b2ca497",
+    "sourceCommit": "6e43f5ca1a7e8fe628a34231db073421c034c013"
   },
-  "entry": "/web-assets/apex-client-4145c8837917d10d.js",
+  "entry": "/web-assets/apex-client-7248207cf0d5eb9a.js",
   "css": "/web-assets/apex-client-ce8d616e3c3e1ab8.css",
   "models": {
     "studio": "/web-assets/phantom-studio-07c3fe85b3ed8e65.glb",
