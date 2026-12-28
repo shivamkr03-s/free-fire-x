@@ -1,11 +1,11 @@
 {
   "build": {
     "version": "V4 Visual Preview",
-    "buildId": "b39e7b9464cceeec",
-    "sourceCommit": "4b90c94503950dc960d0eab5beea3f4b838196d2"
+    "buildId": "1896bae18837e417",
+    "sourceCommit": "e4879bb4f59554d8c1f021757e50e87d0481c8b1"
   },
-  "entry": "/web-assets/apex-client-c78763ecc8c551fe.js",
-  "css": "/web-assets/apex-client-c3e16470939cae31.css",
+  "entry": "/web-assets/apex-client-475387e74a4dcf71.js",
+  "css": "/web-assets/apex-client-e7e59368254b6f91.css",
   "models": {
     "studio": "/web-assets/phantom-studio-07c3fe85b3ed8e65.glb",
     "field": "/web-assets/phantom-field-1f81b786fe2bd426.glb"
