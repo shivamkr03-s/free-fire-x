@@ -1,6 +1,11 @@
 {
-  "entry": "/web-assets/apex-client-df0f68838d02b7f0.js",
-  "css": "/web-assets/apex-client-4e8fbda043a2dc37.css",
+  "build": {
+    "version": "V3 Ultra",
+    "buildId": "b08ef54bd81b86ec",
+    "sourceCommit": "8c4b4a4b949ac79335e73b6b2f934b78b1071cce"
+  },
+  "entry": "/web-assets/apex-client-dd1c247632cfbd94.js",
+  "css": "/web-assets/apex-client-27684295d745494c.css",
   "models": {
     "studio": "/web-assets/phantom-studio-07c3fe85b3ed8e65.glb",
     "field": "/web-assets/phantom-field-1f81b786fe2bd426.glb"
