@@ -1,16 +1,17 @@
 {
   "build": {
-    "version": "V3 Ultra",
-    "buildId": "f41e0a32cd35122a",
-    "sourceCommit": "77b5b1962cde11d5eb211a3e1dddc0e7aa255166"
+    "version": "V4 Visual Preview",
+    "buildId": "be9ee955e14403c6",
+    "sourceCommit": "f1dcaaada198b8cb49203594d7a3a38e3f539c65"
   },
-  "entry": "/web-assets/apex-client-c480a46dbd2a62f2.js",
-  "css": "/web-assets/apex-client-a3972a1262abedc7.css",
+  "entry": "/web-assets/apex-client-ee17e8620191cbc8.js",
+  "css": "/web-assets/apex-client-e234520f4d1a8c25.css",
   "models": {
     "studio": "/web-assets/phantom-studio-07c3fe85b3ed8e65.glb",
     "field": "/web-assets/phantom-field-1f81b786fe2bd426.glb"
   },
   "assets": {
+    "operator-portraits.jpg": "/web-assets/operator-portraits-e1939dad45626df6.jpg",
     "outdoor-sky.hdr": "/web-assets/outdoor-sky-7fbcb159ce96f424.hdr",
     "oasis-cinematic.jpg": "/web-assets/oasis-cinematic-7e415a8b09769a8e.jpg",
     "ph-diff.jpg": "/web-assets/ph-diff-e4026267d4f2e71e.jpg",
@@ -53,12 +54,12 @@
     "cottage-bed.glb": "/web-assets/cottage-bed-b2ab44c92a8fcdc2.glb",
     "cargo-container.glb": "/web-assets/cargo-container-d788b23e43c209fa.glb",
     "lobby-floodlight.glb": "/web-assets/lobby-floodlight-6247d3a241af7135.glb",
-    "assets/characters/field-operator.glb": "/web-assets/field-operator-63843bef822fc491.glb",
-    "assets/characters/coast-ranger.glb": "/web-assets/coast-ranger-cb7dc02906c7bff7.glb",
-    "assets/characters/female-operator.glb": "/web-assets/female-operator-17e772b45fcbbe3c.glb",
-    "assets/characters/breacher-operator.glb": "/web-assets/breacher-operator-19872c302d8d2a6a.glb",
-    "assets/characters/scout-operator.glb": "/web-assets/scout-operator-50174e9c804d25e3.glb",
-    "assets/characters/commander-operator.glb": "/web-assets/commander-operator-fe4952b12cb4a8ea.glb",
-    "assets/characters/female-ranger.glb": "/web-assets/female-ranger-835afe6c18212be9.glb"
+    "assets/characters/field-operator.glb": "/web-assets/field-operator-1b8acba0be1b83e1.glb",
+    "assets/characters/coast-ranger.glb": "/web-assets/coast-ranger-376c1dd1308747fc.glb",
+    "assets/characters/female-operator.glb": "/web-assets/female-operator-138b77f913803e61.glb",
+    "assets/characters/breacher-operator.glb": "/web-assets/breacher-operator-5ccb44ae1f4e5e49.glb",
+    "assets/characters/scout-operator.glb": "/web-assets/scout-operator-397875ba8eb79044.glb",
+    "assets/characters/commander-operator.glb": "/web-assets/commander-operator-a831c550cea79b7c.glb",
+    "assets/characters/female-ranger.glb": "/web-assets/female-ranger-69a4c03063c59c3b.glb"
   }
 }
