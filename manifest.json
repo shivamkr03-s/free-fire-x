@@ -1,11 +1,11 @@
 {
   "build": {
     "version": "V4 Visual Preview",
-    "buildId": "720a53f54f317615",
-    "sourceCommit": "a09b4916039be1e9060993f02e7111e59f998592"
+    "buildId": "b39e7b9464cceeec",
+    "sourceCommit": "4b90c94503950dc960d0eab5beea3f4b838196d2"
   },
-  "entry": "/web-assets/apex-client-f7021f190368f2b3.js",
-  "css": "/web-assets/apex-client-1171109736ca8360.css",
+  "entry": "/web-assets/apex-client-c78763ecc8c551fe.js",
+  "css": "/web-assets/apex-client-c3e16470939cae31.css",
   "models": {
     "studio": "/web-assets/phantom-studio-07c3fe85b3ed8e65.glb",
     "field": "/web-assets/phantom-field-1f81b786fe2bd426.glb"
@@ -13,12 +13,19 @@
   "assets": {
     "arctic-specter-preview.jpg": "/web-assets/arctic-specter-preview-f2e4b8cfa4cd4890.jpg",
     "assets/characters/arctic-specter.glb": "/web-assets/arctic-specter-b5538ee931df1b9e.glb",
+    "ember-vanguard-preview.jpg": "/web-assets/ember-vanguard-preview-6b1f387d840f42e4.jpg",
+    "assets/characters/ember-vanguard.glb": "/web-assets/ember-vanguard-2a370c6130942317.glb",
     "operator-portraits.jpg": "/web-assets/operator-portraits-e1939dad45626df6.jpg",
     "outdoor-sky.hdr": "/web-assets/outdoor-sky-7fbcb159ce96f424.hdr",
     "oasis-cinematic.jpg": "/web-assets/oasis-cinematic-7e415a8b09769a8e.jpg",
     "ph-diff.jpg": "/web-assets/ph-diff-e4026267d4f2e71e.jpg",
     "ph-normal.jpg": "/web-assets/ph-normal-80729ede53d682d6.jpg",
     "ph-rough.jpg": "/web-assets/ph-rough-ec42ecf6d28d6efe.jpg",
+    "coastal-surfaces-diff.jpg": "/web-assets/coastal-surfaces-diff-7c60acc36407cfcd.jpg",
+    "coastal-surfaces-normal.jpg": "/web-assets/coastal-surfaces-normal-4213beceaa451acb.jpg",
+    "coastal-surfaces-rough.jpg": "/web-assets/coastal-surfaces-rough-8b0478ca2e2842f8.jpg",
+    "coastal-lighthouse.glb": "/web-assets/coastal-lighthouse-b747f46fb01083be.glb",
+    "coastal-adobe.glb": "/web-assets/coastal-adobe-e8b86deb6c487b7a.glb",
     "fort-stone-diff.jpg": "/web-assets/fort-stone-diff-a0850353c69b7868.jpg",
     "fort-stone-normal.jpg": "/web-assets/fort-stone-normal-eef2387b3956c2d1.jpg",
     "fort-stone-rough.jpg": "/web-assets/fort-stone-rough-f4dd3817ad144142.jpg",
