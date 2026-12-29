@@ -1,79 +1,267 @@
 {
-  "version": "V6 Alpine",
-  "buildId": "alpine6-4839621669af",
-  "baseSourceCommit": "da4f1faa8ecb01afcbc249d172a481f852945985",
-  "offlineHtmlSha256": "13dc0529f4edda94e731ede81253d209edfd3177b18aa0300575b9a24de556f9",
-  "assets": {
-    "/web-assets/arctic-specter-b5538ee931df1b9e.glb": "b5538ee931df1b9ed6da5697c1b8baee77fce0d11201e6e4fab75d41c350be4d",
-    "/web-assets/arctic-specter-preview-f2e4b8cfa4cd4890.jpg": "f2e4b8cfa4cd48907fa76e2ce63bd2b3759286ea57340e11fe3b7dd289721338",
-    "/web-assets/breacher-operator-5ccb44ae1f4e5e49.glb": "5ccb44ae1f4e5e4950c193575118c7691df7864098c9edd4b79769e48f2a42e7",
-    "/web-assets/campus-brick-diff-614f0df5e6069c2e.jpg": "614f0df5e6069c2ec96afde93784110c671e051b88cf5b3913f25b41d935ef41",
-    "/web-assets/campus-brick-normal-f77d318f18934035.jpg": "f77d318f189340358cdc9450d70f3a2cf2b2b48fd185faaea55462f78d432ae8",
-    "/web-assets/campus-brick-rough-914bc12395778f29.jpg": "914bc12395778f29eb57caaf57e4a958b9b14020cf621640a83c5e908f6e3d71",
-    "/web-assets/cargo-container-d788b23e43c209fa.glb": "d788b23e43c209fa4c4a15730ffdcb46bf3abf17b47d3a7dc36ffe9331762daa",
-    "/web-assets/city-apartment-a2ce2453f266d504.glb": "a2ce2453f266d50428f5a7210a9f3393d0695f6ff15ae4113485e558a8de8540",
-    "/web-assets/city-tenant-1273ef2a7431747a.glb": "1273ef2a7431747a7fe4a35f92c3b7eb76917d037d9078fcc8b8802799fe27e4",
-    "/web-assets/coast-ranger-376c1dd1308747fc.glb": "376c1dd1308747fcd3a39f5d8e0f3e4a31a323979a219bf73f20cf5692b1852f",
-    "/web-assets/coastal-adobe-e8b86deb6c487b7a.glb": "e8b86deb6c487b7a19334cbc5c339f2adbaf0c033ae3196ea6cbe3a7c436c244",
-    "/web-assets/coastal-lighthouse-b747f46fb01083be.glb": "b747f46fb01083be166edb8198e0792b9a6ffa4f554a4e72a1bd2741619ad034",
-    "/web-assets/coastal-surfaces-diff-7c60acc36407cfcd.jpg": "7c60acc36407cfcdc8fa2ff0d34745ff4b5cc2b28378e939ea31dcce11a5a703",
-    "/web-assets/coastal-surfaces-normal-4213beceaa451acb.jpg": "4213beceaa451acb3b11a24aee0593902abd1dabc185cb8a83321476553eec0f",
-    "/web-assets/coastal-surfaces-rough-8b0478ca2e2842f8.jpg": "8b0478ca2e2842f8eb651db3ae76f395fa2d59c5ac041fbe2a992965db2666a5",
-    "/web-assets/commander-operator-a831c550cea79b7c.glb": "a831c550cea79b7c5301e51c39b75c12874ce339c8410ac355f9fd903116007b",
-    "/web-assets/companion-falcon-38501278e364a9e9.glb": "38501278e364a9e9adc5fa1448a5af85a692a6fadb65287fc44f2136b58641d2",
-    "/web-assets/companion-fox-12e244cb17b584af.glb": "12e244cb17b584af3793ea35c459f6d10f9f59de257a81ae984d094af6308269",
-    "/web-assets/companion-robot-1dad86ab4b3732b3.glb": "1dad86ab4b3732b3a837425453382299355467be022c4f71670fa1cfaa83c903",
-    "/web-assets/cottage-bed-b2ab44c92a8fcdc2.glb": "b2ab44c92a8fcdc2df81b6be0cdace088a7bd227c81351c99a9f5a105fc16665",
-    "/web-assets/cottage-cabinet-99e45f382de99a1c.glb": "99e45f382de99a1cc419031e5967e2094d338f029a6f5698fd56de4b7b33609b",
-    "/web-assets/cottage-door-1b58d4b171941767.glb": "1b58d4b17194176737c0b96a376f3a8a16ec9ade794617fad6ba94e4dbec9c10",
-    "/web-assets/cottage-floor-100672e724076d9e.glb": "100672e724076d9e6747cb283ae3132d390c4f5d5c7eb6896f3a6e2311b6b37d",
-    "/web-assets/ember-vanguard-2a370c6130942317.glb": "2a370c6130942317a985eec3870a834f5fbc0270fc08448efdd6c73ddbe7fcc7",
-    "/web-assets/ember-vanguard-preview-6b1f387d840f42e4.jpg": "6b1f387d840f42e48e9466ab79a69fa4905baec1ab65e55cd667a3a1b715fa12",
-    "/web-assets/female-operator-138b77f913803e61.glb": "138b77f913803e61acdc9da6036087152688e82896d643b28afec058e65bfa36",
-    "/web-assets/female-ranger-69a4c03063c59c3b.glb": "69a4c03063c59c3b760f7bcfdd5e1b2e4148701b4cbd7515a2724539cecf3d38",
-    "/web-assets/field-operator-1b8acba0be1b83e1.glb": "1b8acba0be1b83e1b490e422d77e44aec20dfa18d2e8638209041e9f79e2f53a",
-    "/web-assets/forest-aspen-ee93f2e3a6ef1c7f.glb": "ee93f2e3a6ef1c7fe798e5c838ccbe1241f7d7846a4d7f176ba332f89a8cc254",
-    "/web-assets/forest-bark-994e189fb4b7fa16.jpg": "994e189fb4b7fa1619366add40125765a98988fb6c53b756efbdc85c38fdccbb",
-    "/web-assets/forest-fern-fcb07b8bac56f326.glb": "fcb07b8bac56f32665cb9311a4b2c4102974b6c14faa5e07e594972f85cc96bc",
-    "/web-assets/fort-stone-diff-a0850353c69b7868.jpg": "a0850353c69b786825204aa96fb890ed35c998e39e771ddccb5c423b015d4703",
-    "/web-assets/fort-stone-normal-eef2387b3956c2d1.jpg": "eef2387b3956c2d1f5183118184c680b26763594e6f5f2f16f13f51d148f777d",
-    "/web-assets/fort-stone-rough-f4dd3817ad144142.jpg": "f4dd3817ad144142d2a9799b1002fc125ca1f613430a01ec96ebba66ae89c1c1",
-    "/web-assets/granite.jpg": "0f00a47cbb923ed5b4184b0ef5f40862a2b2249ac1e7f7a4d2ab8417583261d5",
-    "/web-assets/industrial-steel-diff-c3d158bc84806598.jpg": "c3d158bc84806598d97db27d2c0bfcb94a9d6f7c5d91e14528752c2bbcf674c0",
-    "/web-assets/industrial-steel-normal-9944e4eb27a1eb8c.jpg": "9944e4eb27a1eb8cc9a8e152adde7ac8c43c3525981d22c5dda153e0fa68bbf1",
-    "/web-assets/industrial-steel-rough-a75f78d1bc021f04.jpg": "a75f78d1bc021f0450b5960f7e5a7ec8c21a28fc820472a18988720aaa060ea8",
-    "/web-assets/landmark-shop-de2f1e0804219919.glb": "de2f1e0804219919f9d3aa8069cfdf6d1ec3d9bd870c255ebe48011e072aebc9",
-    "/web-assets/landmark-workshop-d7234e167a13ff21.glb": "d7234e167a13ff21fe3d56c7879363dd917826ca680c792363bf457a0ae686f7",
-    "/web-assets/lobby-floodlight-6247d3a241af7135.glb": "6247d3a241af71355e45da5e83cf352f7974fa4483ba752837423bbc526e7b87",
-    "/web-assets/oasis-cinematic-7e415a8b09769a8e.jpg": "7e415a8b09769a8e24126cdcd59e473c82ed8f9a4698ff0640d1f111d62529dd",
-    "/web-assets/observatory-dish-ef503b1d7afbfe16.glb": "ef503b1d7afbfe1660476c084ffb5f320423810fa6acb8174d9ce3cc57a46d2b",
-    "/web-assets/operator-portraits-e1939dad45626df6.jpg": "e1939dad45626df6bacd3d0e0178de47f02a7e8e0f11934189c7a2e4dec5332a",
-    "/web-assets/outdoor-sky-7fbcb159ce96f424.hdr": "7fbcb159ce96f424bf6bef29c1a1b96dff69ab7b9fe80f0c900e5622e2dae7b7",
-    "/web-assets/ph-diff-e4026267d4f2e71e.jpg": "e4026267d4f2e71efa13da90df4f99d5fbbde59023600f7844ae7e894b4434ac",
-    "/web-assets/ph-facade-windows-f20678ebabd7411f.glb": "f20678ebabd7411fb9bda9c379ce86dbb59bab96ac73452b2ccf1fcde6547255",
-    "/web-assets/ph-foliage-cluster-20249b66e687b55d.png": "20249b66e687b55de82844f4410746d6acfbab0e708a2831d51f54306ef37f8a",
-    "/web-assets/ph-normal-80729ede53d682d6.jpg": "80729ede53d682d6b122f78f43679c1fbbbc1e4630c1398638be90a2b701ba14",
-    "/web-assets/ph-rock-face-lod-2a3bc71889a831a9.glb": "2a3bc71889a831a9665af2df84f58a17dea2a6f36461b9649bc02870e443166d",
-    "/web-assets/ph-rough-ec42ecf6d28d6efe.jpg": "ec42ecf6d28d6efee4342a231d5f4624eb425ae7b0d09a6e342b90add4b41447",
-    "/web-assets/phantom-field-1f81b786fe2bd426.glb": "1f81b786fe2bd42607c8e00892ec9d52bcf7a50496826a69914543459e864674",
-    "/web-assets/phantom-studio-07c3fe85b3ed8e65.glb": "07c3fe85b3ed8e657278b58717af1c870fea5a72f6c3977068f84fa0149f0e57",
-    "/web-assets/rail-platform-effcfa78d3d93c9c.glb": "effcfa78d3d93c9c6f2942e49e39ea87e5aee59899815702af0c433fa87d81d6",
-    "/web-assets/rail-track-5b154147c6fc70d4.glb": "5b154147c6fc70d4ec11f893b95701b74b10d7bea78d0c72fab3d72232fa255a",
-    "/web-assets/sash.jpg": "0579575824e6902a26d460cb2263da0d419c19254b6e231f702c508a0f5e9b09",
-    "/web-assets/scout-operator-397875ba8eb79044.glb": "397875ba8eb790446eb9b2cdb8fcd8faa728f306f764bc4a6c181da056a31a20",
-    "/web-assets/solar-farm-panel-dcde4480fd3eaf1d.glb": "dcde4480fd3eaf1d97ab019985c4d8cf2efd2c40de3add0b4d97eb3e9bd64d63",
-    "/web-assets/transport-aircraft-dac30a7a93e170df.glb": "dac30a7a93e170df41839b089dfdf06270afcc9d05a81ad2363f4a001a38a51a",
-    "/web-assets/vehicle-moto-detail-5fa7095de2fb5101.glb": "5fa7095de2fb51016ddf1893f4e5400e994ab72dec6055f95dc7f3b5d2ed805a",
-    "/web-assets/vehicle-moto-small-33c23a4b0cc8096b.glb": "33c23a4b0cc8096b5a6a13bd9657c4b8695fd4c8bda7dae43998dd98b8cddf23",
-    "/web-assets/vehicle-pickup-detail-bfb9651dd47eef93.glb": "bfb9651dd47eef93f15471d1416ef936855db149c9e6b6c9b04adae70a309075",
-    "/web-assets/vehicle-pickup-small-d5397670f6691b2b.glb": "d5397670f6691b2bd58b19bc569b8ed799d2824f7eb66769ce313adb30d76a5f"
+  "version": "V8 Breakwater",
+  "buildId": "breakwater8-7976312ef4d4",
+  "files": {
+    "/web-assets/arctic-specter-b5538ee931df1b9e.glb": {
+      "sha256": "b5538ee931df1b9ed6da5697c1b8baee77fce0d11201e6e4fab75d41c350be4d",
+      "size": 1483620
+    },
+    "/web-assets/arctic-specter-preview-f2e4b8cfa4cd4890.jpg": {
+      "sha256": "f2e4b8cfa4cd48907fa76e2ce63bd2b3759286ea57340e11fe3b7dd289721338",
+      "size": 20934
+    },
+    "/web-assets/breacher-operator-5ccb44ae1f4e5e49.glb": {
+      "sha256": "5ccb44ae1f4e5e4950c193575118c7691df7864098c9edd4b79769e48f2a42e7",
+      "size": 1923292
+    },
+    "/web-assets/campus-brick-diff-614f0df5e6069c2e.jpg": {
+      "sha256": "614f0df5e6069c2ec96afde93784110c671e051b88cf5b3913f25b41d935ef41",
+      "size": 49589
+    },
+    "/web-assets/campus-brick-normal-f77d318f18934035.jpg": {
+      "sha256": "f77d318f189340358cdc9450d70f3a2cf2b2b48fd185faaea55462f78d432ae8",
+      "size": 64608
+    },
+    "/web-assets/campus-brick-rough-914bc12395778f29.jpg": {
+      "sha256": "914bc12395778f29eb57caaf57e4a958b9b14020cf621640a83c5e908f6e3d71",
+      "size": 13357
+    },
+    "/web-assets/cargo-container-d788b23e43c209fa.glb": {
+      "sha256": "d788b23e43c209fa4c4a15730ffdcb46bf3abf17b47d3a7dc36ffe9331762daa",
+      "size": 287540
+    },
+    "/web-assets/city-apartment-a2ce2453f266d504.glb": {
+      "sha256": "a2ce2453f266d50428f5a7210a9f3393d0695f6ff15ae4113485e558a8de8540",
+      "size": 308384
+    },
+    "/web-assets/city-tenant-1273ef2a7431747a.glb": {
+      "sha256": "1273ef2a7431747a7fe4a35f92c3b7eb76917d037d9078fcc8b8802799fe27e4",
+      "size": 330116
+    },
+    "/web-assets/coast-ranger-376c1dd1308747fc.glb": {
+      "sha256": "376c1dd1308747fcd3a39f5d8e0f3e4a31a323979a219bf73f20cf5692b1852f",
+      "size": 1198152
+    },
+    "/web-assets/coastal-adobe-e8b86deb6c487b7a.glb": {
+      "sha256": "e8b86deb6c487b7a19334cbc5c339f2adbaf0c033ae3196ea6cbe3a7c436c244",
+      "size": 180592
+    },
+    "/web-assets/coastal-lighthouse-b747f46fb01083be.glb": {
+      "sha256": "b747f46fb01083be166edb8198e0792b9a6ffa4f554a4e72a1bd2741619ad034",
+      "size": 219020
+    },
+    "/web-assets/coastal-surfaces-diff-7c60acc36407cfcd.jpg": {
+      "sha256": "7c60acc36407cfcdc8fa2ff0d34745ff4b5cc2b28378e939ea31dcce11a5a703",
+      "size": 297299
+    },
+    "/web-assets/coastal-surfaces-normal-4213beceaa451acb.jpg": {
+      "sha256": "4213beceaa451acb3b11a24aee0593902abd1dabc185cb8a83321476553eec0f",
+      "size": 41176
+    },
+    "/web-assets/coastal-surfaces-rough-8b0478ca2e2842f8.jpg": {
+      "sha256": "8b0478ca2e2842f8eb651db3ae76f395fa2d59c5ac041fbe2a992965db2666a5",
+      "size": 58448
+    },
+    "/web-assets/commander-operator-a831c550cea79b7c.glb": {
+      "sha256": "a831c550cea79b7c5301e51c39b75c12874ce339c8410ac355f9fd903116007b",
+      "size": 2091524
+    },
+    "/web-assets/companion-falcon-38501278e364a9e9.glb": {
+      "sha256": "38501278e364a9e9adc5fa1448a5af85a692a6fadb65287fc44f2136b58641d2",
+      "size": 367116
+    },
+    "/web-assets/companion-fox-12e244cb17b584af.glb": {
+      "sha256": "12e244cb17b584af3793ea35c459f6d10f9f59de257a81ae984d094af6308269",
+      "size": 770268
+    },
+    "/web-assets/companion-robot-1dad86ab4b3732b3.glb": {
+      "sha256": "1dad86ab4b3732b3a837425453382299355467be022c4f71670fa1cfaa83c903",
+      "size": 247624
+    },
+    "/web-assets/cottage-bed-b2ab44c92a8fcdc2.glb": {
+      "sha256": "b2ab44c92a8fcdc2df81b6be0cdace088a7bd227c81351c99a9f5a105fc16665",
+      "size": 79464
+    },
+    "/web-assets/cottage-cabinet-99e45f382de99a1c.glb": {
+      "sha256": "99e45f382de99a1cc419031e5967e2094d338f029a6f5698fd56de4b7b33609b",
+      "size": 38928
+    },
+    "/web-assets/cottage-door-1b58d4b171941767.glb": {
+      "sha256": "1b58d4b17194176737c0b96a376f3a8a16ec9ade794617fad6ba94e4dbec9c10",
+      "size": 155096
+    },
+    "/web-assets/cottage-floor-100672e724076d9e.glb": {
+      "sha256": "100672e724076d9e6747cb283ae3132d390c4f5d5c7eb6896f3a6e2311b6b37d",
+      "size": 29732
+    },
+    "/web-assets/ember-vanguard-2a370c6130942317.glb": {
+      "sha256": "2a370c6130942317a985eec3870a834f5fbc0270fc08448efdd6c73ddbe7fcc7",
+      "size": 1524816
+    },
+    "/web-assets/ember-vanguard-preview-6b1f387d840f42e4.jpg": {
+      "sha256": "6b1f387d840f42e48e9466ab79a69fa4905baec1ab65e55cd667a3a1b715fa12",
+      "size": 44154
+    },
+    "/web-assets/female-operator-138b77f913803e61.glb": {
+      "sha256": "138b77f913803e61acdc9da6036087152688e82896d643b28afec058e65bfa36",
+      "size": 1689492
+    },
+    "/web-assets/female-ranger-69a4c03063c59c3b.glb": {
+      "sha256": "69a4c03063c59c3b760f7bcfdd5e1b2e4148701b4cbd7515a2724539cecf3d38",
+      "size": 1697804
+    },
+    "/web-assets/field-operator-1b8acba0be1b83e1.glb": {
+      "sha256": "1b8acba0be1b83e1b490e422d77e44aec20dfa18d2e8638209041e9f79e2f53a",
+      "size": 1680656
+    },
+    "/web-assets/forest-aspen-ee93f2e3a6ef1c7f.glb": {
+      "sha256": "ee93f2e3a6ef1c7fe798e5c838ccbe1241f7d7846a4d7f176ba332f89a8cc254",
+      "size": 181308
+    },
+    "/web-assets/forest-bark-994e189fb4b7fa16.jpg": {
+      "sha256": "994e189fb4b7fa1619366add40125765a98988fb6c53b756efbdc85c38fdccbb",
+      "size": 87322
+    },
+    "/web-assets/forest-fern-fcb07b8bac56f326.glb": {
+      "sha256": "fcb07b8bac56f32665cb9311a4b2c4102974b6c14faa5e07e594972f85cc96bc",
+      "size": 232196
+    },
+    "/web-assets/fort-stone-diff-a0850353c69b7868.jpg": {
+      "sha256": "a0850353c69b786825204aa96fb890ed35c998e39e771ddccb5c423b015d4703",
+      "size": 58426
+    },
+    "/web-assets/fort-stone-normal-eef2387b3956c2d1.jpg": {
+      "sha256": "eef2387b3956c2d1f5183118184c680b26763594e6f5f2f16f13f51d148f777d",
+      "size": 177718
+    },
+    "/web-assets/fort-stone-rough-f4dd3817ad144142.jpg": {
+      "sha256": "f4dd3817ad144142d2a9799b1002fc125ca1f613430a01ec96ebba66ae89c1c1",
+      "size": 54906
+    },
+    "/web-assets/granite.jpg": {
+      "sha256": "0f00a47cbb923ed5b4184b0ef5f40862a2b2249ac1e7f7a4d2ab8417583261d5",
+      "size": 593335
+    },
+    "/web-assets/industrial-steel-diff-c3d158bc84806598.jpg": {
+      "sha256": "c3d158bc84806598d97db27d2c0bfcb94a9d6f7c5d91e14528752c2bbcf674c0",
+      "size": 27865
+    },
+    "/web-assets/industrial-steel-normal-9944e4eb27a1eb8c.jpg": {
+      "sha256": "9944e4eb27a1eb8cc9a8e152adde7ac8c43c3525981d22c5dda153e0fa68bbf1",
+      "size": 30363
+    },
+    "/web-assets/industrial-steel-rough-a75f78d1bc021f04.jpg": {
+      "sha256": "a75f78d1bc021f0450b5960f7e5a7ec8c21a28fc820472a18988720aaa060ea8",
+      "size": 48303
+    },
+    "/web-assets/landmark-shop-de2f1e0804219919.glb": {
+      "sha256": "de2f1e0804219919f9d3aa8069cfdf6d1ec3d9bd870c255ebe48011e072aebc9",
+      "size": 877592
+    },
+    "/web-assets/landmark-workshop-d7234e167a13ff21.glb": {
+      "sha256": "d7234e167a13ff21fe3d56c7879363dd917826ca680c792363bf457a0ae686f7",
+      "size": 763668
+    },
+    "/web-assets/lobby-floodlight-6247d3a241af7135.glb": {
+      "sha256": "6247d3a241af71355e45da5e83cf352f7974fa4483ba752837423bbc526e7b87",
+      "size": 188284
+    },
+    "/web-assets/oasis-cinematic-7e415a8b09769a8e.jpg": {
+      "sha256": "7e415a8b09769a8e24126cdcd59e473c82ed8f9a4698ff0640d1f111d62529dd",
+      "size": 238580
+    },
+    "/web-assets/observatory-dish-ef503b1d7afbfe16.glb": {
+      "sha256": "ef503b1d7afbfe1660476c084ffb5f320423810fa6acb8174d9ce3cc57a46d2b",
+      "size": 39188
+    },
+    "/web-assets/operator-portraits-e1939dad45626df6.jpg": {
+      "sha256": "e1939dad45626df6bacd3d0e0178de47f02a7e8e0f11934189c7a2e4dec5332a",
+      "size": 99259
+    },
+    "/web-assets/outdoor-sky-7fbcb159ce96f424.hdr": {
+      "sha256": "7fbcb159ce96f424bf6bef29c1a1b96dff69ab7b9fe80f0c900e5622e2dae7b7",
+      "size": 529457
+    },
+    "/web-assets/ph-diff-e4026267d4f2e71e.jpg": {
+      "sha256": "e4026267d4f2e71efa13da90df4f99d5fbbde59023600f7844ae7e894b4434ac",
+      "size": 257465
+    },
+    "/web-assets/ph-facade-windows-f20678ebabd7411f.glb": {
+      "sha256": "f20678ebabd7411fb9bda9c379ce86dbb59bab96ac73452b2ccf1fcde6547255",
+      "size": 256540
+    },
+    "/web-assets/ph-foliage-cluster-20249b66e687b55d.png": {
+      "sha256": "20249b66e687b55de82844f4410746d6acfbab0e708a2831d51f54306ef37f8a",
+      "size": 314415
+    },
+    "/web-assets/ph-normal-80729ede53d682d6.jpg": {
+      "sha256": "80729ede53d682d6b122f78f43679c1fbbbc1e4630c1398638be90a2b701ba14",
+      "size": 61783
+    },
+    "/web-assets/ph-rock-face-lod-2a3bc71889a831a9.glb": {
+      "sha256": "2a3bc71889a831a9665af2df84f58a17dea2a6f36461b9649bc02870e443166d",
+      "size": 302500
+    },
+    "/web-assets/ph-rough-ec42ecf6d28d6efe.jpg": {
+      "sha256": "ec42ecf6d28d6efee4342a231d5f4624eb425ae7b0d09a6e342b90add4b41447",
+      "size": 45112
+    },
+    "/web-assets/phantom-field-1f81b786fe2bd426.glb": {
+      "sha256": "1f81b786fe2bd42607c8e00892ec9d52bcf7a50496826a69914543459e864674",
+      "size": 879036
+    },
+    "/web-assets/phantom-studio-07c3fe85b3ed8e65.glb": {
+      "sha256": "07c3fe85b3ed8e657278b58717af1c870fea5a72f6c3977068f84fa0149f0e57",
+      "size": 1151316
+    },
+    "/web-assets/rail-platform-effcfa78d3d93c9c.glb": {
+      "sha256": "effcfa78d3d93c9c6f2942e49e39ea87e5aee59899815702af0c433fa87d81d6",
+      "size": 40080
+    },
+    "/web-assets/rail-track-5b154147c6fc70d4.glb": {
+      "sha256": "5b154147c6fc70d4ec11f893b95701b74b10d7bea78d0c72fab3d72232fa255a",
+      "size": 156936
+    },
+    "/web-assets/sash.jpg": {
+      "sha256": "0579575824e6902a26d460cb2263da0d419c19254b6e231f702c508a0f5e9b09",
+      "size": 122169
+    },
+    "/web-assets/scout-operator-397875ba8eb79044.glb": {
+      "sha256": "397875ba8eb790446eb9b2cdb8fcd8faa728f306f764bc4a6c181da056a31a20",
+      "size": 1083256
+    },
+    "/web-assets/solar-farm-panel-dcde4480fd3eaf1d.glb": {
+      "sha256": "dcde4480fd3eaf1d97ab019985c4d8cf2efd2c40de3add0b4d97eb3e9bd64d63",
+      "size": 100860
+    },
+    "/web-assets/transport-aircraft-dac30a7a93e170df.glb": {
+      "sha256": "dac30a7a93e170df41839b089dfdf06270afcc9d05a81ad2363f4a001a38a51a",
+      "size": 807276
+    },
+    "/web-assets/vehicle-moto-detail-5fa7095de2fb5101.glb": {
+      "sha256": "5fa7095de2fb51016ddf1893f4e5400e994ab72dec6055f95dc7f3b5d2ed805a",
+      "size": 1765820
+    },
+    "/web-assets/vehicle-moto-small-33c23a4b0cc8096b.glb": {
+      "sha256": "33c23a4b0cc8096b5a6a13bd9657c4b8695fd4c8bda7dae43998dd98b8cddf23",
+      "size": 504324
+    },
+    "/web-assets/vehicle-pickup-detail-bfb9651dd47eef93.glb": {
+      "sha256": "bfb9651dd47eef93f15471d1416ef936855db149c9e6b6c9b04adae70a309075",
+      "size": 495900
+    },
+    "/web-assets/vehicle-pickup-small-d5397670f6691b2b.glb": {
+      "sha256": "d5397670f6691b2bd58b19bc569b8ed799d2824f7eb66769ce313adb30d76a5f",
+      "size": 119636
+    },
+    "/web-assets/apex-client-7976312ef4d40daf.js": {
+      "sha256": "7976312ef4d40daf90390a7d310dc5f157a036872c63818dd76a5cc4e379a8f5",
+      "size": 1618516
+    },
+    "/web-assets/apex-client-4edfc31ba00adfdb.css": {
+      "sha256": "4edfc31ba00adfdbf5bad1b28aca6d02312cb597d7f523c760c813192d01ae53",
+      "size": 192725
+    }
   },
-  "module": {
-    "path": "/web-assets/apex-client-4839621669af2e9b.js",
-    "sha256": "4839621669af2e9bb10826f9221dfb514381fa3fc6716973d53110d109bb4947"
-  },
-  "stylesheet": {
-    "path": "/web-assets/apex-client-3f851d4162ab7596.css",
-    "sha256": "3f851d4162ab7596594070f6cdff59b1d0c559b406b2c1f0035ee2fe0357db4c"
-  }
+  "offline": true
 }
