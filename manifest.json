@@ -1,14 +1,14 @@
 {
-  "version": "V8.2 Stormfront",
-  "buildId": "stormfront82-a2a1b5ff0649",
+  "version": "V8.3 Touch Strike",
+  "buildId": "touchstrike83-d3ef323b6726",
   "files": {
-    "/web-assets/apex-client-0b41a9c657f08de4.css": {
-      "sha256": "0b41a9c657f08de4b60d2213f31034f3d5daf2e771451fc84275d31683690e6c",
-      "size": 197530
+    "/web-assets/apex-client-63a53c7d5279a3fb.css": {
+      "sha256": "63a53c7d5279a3fb30f48faf12a96f429baf32d2dc60e188e654ee5ff05781cf",
+      "size": 200634
     },
-    "/web-assets/apex-client-a2a1b5ff06490a74.js": {
-      "sha256": "a2a1b5ff06490a746fa563f8b5a1476c4b31a155966dea71abf174295c642751",
-      "size": 1644794
+    "/web-assets/apex-client-d3ef323b6726fe7b.js": {
+      "sha256": "d3ef323b6726fe7b6a8b86f079423b506ffd92b185fe9265a97f8cf39413de27",
+      "size": 1646845
     },
     "/web-assets/apex-rapier-v021.mjs": {
       "sha256": "02dc6a4e2fffc013bab08fbb44fa68f501d8303615e9afe4c7d89ad4eedda0d0",
