@@ -1,6 +1,6 @@
 {
-  "version": "V8 Breakwater",
-  "buildId": "breakwater8-7976312ef4d4",
+  "version": "V8.1 Forged Breakwater",
+  "buildId": "breakwater81-2a73727006ae",
   "files": {
     "/web-assets/arctic-specter-b5538ee931df1b9e.glb": {
       "sha256": "b5538ee931df1b9ed6da5697c1b8baee77fce0d11201e6e4fab75d41c350be4d",
@@ -254,13 +254,17 @@
       "sha256": "d5397670f6691b2bd58b19bc569b8ed799d2824f7eb66769ce313adb30d76a5f",
       "size": 119636
     },
-    "/web-assets/apex-client-7976312ef4d40daf.js": {
-      "sha256": "7976312ef4d40daf90390a7d310dc5f157a036872c63818dd76a5cc4e379a8f5",
-      "size": 1618516
+    "/web-assets/apex-client-2a73727006ae76e4.js": {
+      "sha256": "2a73727006ae76e4dc876e10f6155b588b5d4fbb5558a70f0d2a67847facf12d",
+      "size": 1620443
     },
     "/web-assets/apex-client-4edfc31ba00adfdb.css": {
       "sha256": "4edfc31ba00adfdbf5bad1b28aca6d02312cb597d7f523c760c813192d01ae53",
       "size": 192725
+    },
+    "/web-assets/forged-vest.glb": {
+      "sha256": "48eebcb4b826cd89d44cfef035038228aa1cc338070892a561b462f2aea0f228",
+      "size": 204520
     }
   },
   "offline": true
