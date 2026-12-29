@@ -1,7 +1,19 @@
 {
-  "version": "V8.1 Forged Breakwater",
-  "buildId": "breakwater81-2a73727006ae",
+  "version": "V8.2 Stormfront",
+  "buildId": "stormfront82-a2a1b5ff0649",
   "files": {
+    "/web-assets/apex-client-0b41a9c657f08de4.css": {
+      "sha256": "0b41a9c657f08de4b60d2213f31034f3d5daf2e771451fc84275d31683690e6c",
+      "size": 197530
+    },
+    "/web-assets/apex-client-a2a1b5ff06490a74.js": {
+      "sha256": "a2a1b5ff06490a746fa563f8b5a1476c4b31a155966dea71abf174295c642751",
+      "size": 1644794
+    },
+    "/web-assets/apex-rapier-v021.mjs": {
+      "sha256": "02dc6a4e2fffc013bab08fbb44fa68f501d8303615e9afe4c7d89ad4eedda0d0",
+      "size": 4340292
+    },
     "/web-assets/arctic-specter-b5538ee931df1b9e.glb": {
       "sha256": "b5538ee931df1b9ed6da5697c1b8baee77fce0d11201e6e4fab75d41c350be4d",
       "size": 1483620
@@ -126,6 +138,18 @@
       "sha256": "fcb07b8bac56f32665cb9311a4b2c4102974b6c14faa5e07e594972f85cc96bc",
       "size": 232196
     },
+    "/web-assets/forged-environment.glb": {
+      "sha256": "885ee7c776d4d045b9a8027d0e72f7a2606b8b5c4452b3ba537996f49c4c7878",
+      "size": 595464
+    },
+    "/web-assets/forged-pack.glb": {
+      "sha256": "6738e25a11749c1a9f7d6cb12cbf45ed277a16d53440e135831a821d4a2e6968",
+      "size": 879152
+    },
+    "/web-assets/forged-vest.glb": {
+      "sha256": "48eebcb4b826cd89d44cfef035038228aa1cc338070892a561b462f2aea0f228",
+      "size": 204520
+    },
     "/web-assets/fort-stone-diff-a0850353c69b7868.jpg": {
       "sha256": "a0850353c69b786825204aa96fb890ed35c998e39e771ddccb5c423b015d4703",
       "size": 58426
@@ -141,6 +165,10 @@
     "/web-assets/granite.jpg": {
       "sha256": "0f00a47cbb923ed5b4184b0ef5f40862a2b2249ac1e7f7a4d2ab8417583261d5",
       "size": 593335
+    },
+    "/web-assets/graphics-lab.mjs": {
+      "sha256": "1b61d69e664308594a0d8394298814d20a57a1d1f8467f395fd9cca2642625f1",
+      "size": 1125057
     },
     "/web-assets/industrial-steel-diff-c3d158bc84806598.jpg": {
       "sha256": "c3d158bc84806598d97db27d2c0bfcb94a9d6f7c5d91e14528752c2bbcf674c0",
@@ -253,18 +281,6 @@
     "/web-assets/vehicle-pickup-small-d5397670f6691b2b.glb": {
       "sha256": "d5397670f6691b2bd58b19bc569b8ed799d2824f7eb66769ce313adb30d76a5f",
       "size": 119636
-    },
-    "/web-assets/apex-client-2a73727006ae76e4.js": {
-      "sha256": "2a73727006ae76e4dc876e10f6155b588b5d4fbb5558a70f0d2a67847facf12d",
-      "size": 1620443
-    },
-    "/web-assets/apex-client-4edfc31ba00adfdb.css": {
-      "sha256": "4edfc31ba00adfdbf5bad1b28aca6d02312cb597d7f523c760c813192d01ae53",
-      "size": 192725
-    },
-    "/web-assets/forged-vest.glb": {
-      "sha256": "48eebcb4b826cd89d44cfef035038228aa1cc338070892a561b462f2aea0f228",
-      "size": 204520
     }
   },
   "offline": true
