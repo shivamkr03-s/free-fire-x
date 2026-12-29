@@ -1,14 +1,18 @@
 {
-  "version": "V8.5 ClearView",
-  "buildId": "5747d0b2ce6a858e",
+  "version": "V8.6 Horizon",
+  "buildId": "1cf1bb1c8e97c1fd",
   "files": {
+    "/privacy.html": {
+      "sha256": "3d21eccfe8229ef0375385dd1363223fcf8ead69e340fa97fca159201d5f568a",
+      "size": 2243
+    },
     "/web-assets/apex-client-060e59531109a5a2.css": {
       "sha256": "060e59531109a5a219efa21c00fb6fac2ab9bd8843134adcba3dcb1409d67ea1",
       "size": 204659
     },
-    "/web-assets/apex-client-5747d0b2ce6a858e.js": {
-      "sha256": "5747d0b2ce6a858e7e1d6ef313f81c9052941387d4c18d9e8c6423679b434268",
-      "size": 1665432
+    "/web-assets/apex-client-1cf1bb1c8e97c1fd.js": {
+      "sha256": "1cf1bb1c8e97c1fd42b08b54c4cf3f6d6cdac3b643c0bf11cef3eb575d2fab7e",
+      "size": 1668113
     },
     "/web-assets/apex-rapier-v021.mjs": {
       "sha256": "02dc6a4e2fffc013bab08fbb44fa68f501d8303615e9afe4c7d89ad4eedda0d0",
