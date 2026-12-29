@@ -1,14 +1,14 @@
 {
-  "version": "V8.3 Touch Strike",
-  "buildId": "touchstrike83-d3ef323b6726",
+  "version": "V8.4 GPU Preview",
+  "buildId": "1be38ffc211178d1",
   "files": {
+    "/web-assets/apex-client-1be38ffc211178d1.js": {
+      "sha256": "1be38ffc211178d1eb6b345b902416f94b8a53e6c3dca5f08e23369a84db41f4",
+      "size": 1651757
+    },
     "/web-assets/apex-client-63a53c7d5279a3fb.css": {
       "sha256": "63a53c7d5279a3fb30f48faf12a96f429baf32d2dc60e188e654ee5ff05781cf",
       "size": 200634
-    },
-    "/web-assets/apex-client-d3ef323b6726fe7b.js": {
-      "sha256": "d3ef323b6726fe7b6a8b86f079423b506ffd92b185fe9265a97f8cf39413de27",
-      "size": 1646845
     },
     "/web-assets/apex-rapier-v021.mjs": {
       "sha256": "02dc6a4e2fffc013bab08fbb44fa68f501d8303615e9afe4c7d89ad4eedda0d0",
@@ -193,6 +193,10 @@
     "/web-assets/lobby-floodlight-6247d3a241af7135.glb": {
       "sha256": "6247d3a241af71355e45da5e83cf352f7974fa4483ba752837423bbc526e7b87",
       "size": 188284
+    },
+    "/web-assets/match-gpu.mjs": {
+      "sha256": "2a3025e90684cd829d1c9e0193f74ac303371cb5431c2f40c28b5e7a0907f158",
+      "size": 938561
     },
     "/web-assets/oasis-cinematic-7e415a8b09769a8e.jpg": {
       "sha256": "7e415a8b09769a8e24126cdcd59e473c82ed8f9a4698ff0640d1f111d62529dd",
