@@ -1,14 +1,14 @@
 {
-  "version": "V8.4.1 GPU Preview",
-  "buildId": "6a35f07664e7f909",
+  "version": "V8.5 ClearView",
+  "buildId": "5747d0b2ce6a858e",
   "files": {
-    "/web-assets/apex-client-63a53c7d5279a3fb.css": {
-      "sha256": "63a53c7d5279a3fb30f48faf12a96f429baf32d2dc60e188e654ee5ff05781cf",
-      "size": 200634
+    "/web-assets/apex-client-060e59531109a5a2.css": {
+      "sha256": "060e59531109a5a219efa21c00fb6fac2ab9bd8843134adcba3dcb1409d67ea1",
+      "size": 204659
     },
-    "/web-assets/apex-client-6a35f07664e7f909.js": {
-      "sha256": "6a35f07664e7f90946a18f08090c70198f2e1220d9f7e7e3419f31765a4383cf",
-      "size": 1651824
+    "/web-assets/apex-client-5747d0b2ce6a858e.js": {
+      "sha256": "5747d0b2ce6a858e7e1d6ef313f81c9052941387d4c18d9e8c6423679b434268",
+      "size": 1665432
     },
     "/web-assets/apex-rapier-v021.mjs": {
       "sha256": "02dc6a4e2fffc013bab08fbb44fa68f501d8303615e9afe4c7d89ad4eedda0d0",
