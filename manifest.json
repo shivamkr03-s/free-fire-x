@@ -1,18 +1,18 @@
 {
-  "version": "V8.6 Horizon",
-  "buildId": "1cf1bb1c8e97c1fd",
+  "version": "V8.7 Stormlight",
+  "buildId": "fae595f8f55b135a",
   "files": {
     "/privacy.html": {
       "sha256": "3d21eccfe8229ef0375385dd1363223fcf8ead69e340fa97fca159201d5f568a",
       "size": 2243
     },
-    "/web-assets/apex-client-060e59531109a5a2.css": {
-      "sha256": "060e59531109a5a219efa21c00fb6fac2ab9bd8843134adcba3dcb1409d67ea1",
-      "size": 204659
+    "/web-assets/apex-client-bd70b398cf7b6b68.css": {
+      "sha256": "bd70b398cf7b6b688d79ecf92e24eaee75577644b3a3cb4990e5d948e861f624",
+      "size": 218097
     },
-    "/web-assets/apex-client-1cf1bb1c8e97c1fd.js": {
-      "sha256": "1cf1bb1c8e97c1fd42b08b54c4cf3f6d6cdac3b643c0bf11cef3eb575d2fab7e",
-      "size": 1668113
+    "/web-assets/apex-client-fae595f8f55b135a.js": {
+      "sha256": "fae595f8f55b135ad28cd43b6b137f0e06dbe1f539d42c4b72b5a00df4a68c81",
+      "size": 1700379
     },
     "/web-assets/apex-rapier-v021.mjs": {
       "sha256": "02dc6a4e2fffc013bab08fbb44fa68f501d8303615e9afe4c7d89ad4eedda0d0",
@@ -250,6 +250,10 @@
       "sha256": "07c3fe85b3ed8e657278b58717af1c870fea5a72f6c3977068f84fa0149f0e57",
       "size": 1151316
     },
+    "/web-assets/quaternius-horse87-00433d6a01df850e.glb": {
+      "sha256": "00433d6a01df850e975d7dccda9641a970c87bd16773cb9aa1a4f333502dd37b",
+      "size": 388132
+    },
     "/web-assets/rail-platform-effcfa78d3d93c9c.glb": {
       "sha256": "effcfa78d3d93c9c6f2942e49e39ea87e5aee59899815702af0c433fa87d81d6",
       "size": 40080
@@ -269,6 +273,10 @@
     "/web-assets/solar-farm-panel-dcde4480fd3eaf1d.glb": {
       "sha256": "dcde4480fd3eaf1d97ab019985c4d8cf2efd2c40de3add0b4d97eb3e9bd64d63",
       "size": 100860
+    },
+    "/web-assets/stormlight-title-7e134dfe641b10d8.webp": {
+      "sha256": "7e134dfe641b10d8de084b1785874a1e3f08df9a7048de736a326545221bb7f3",
+      "size": 138820
     },
     "/web-assets/transport-aircraft-dac30a7a93e170df.glb": {
       "sha256": "dac30a7a93e170df41839b089dfdf06270afcc9d05a81ad2363f4a001a38a51a",
