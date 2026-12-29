@@ -1,18 +1,22 @@
 {
-  "version": "V8.7 Stormlight",
-  "buildId": "fae595f8f55b135a",
+  "version": "V8.8 Monster Rift",
+  "buildId": "d6e618a61374b1bc",
   "files": {
+    "/monster-rift.html": {
+      "sha256": "1924276c1c49e25153a79dd266a0bd80bac3454b2a27164d64137b0a510b71f8",
+      "size": 9489
+    },
     "/privacy.html": {
       "sha256": "3d21eccfe8229ef0375385dd1363223fcf8ead69e340fa97fca159201d5f568a",
       "size": 2243
     },
-    "/web-assets/apex-client-bd70b398cf7b6b68.css": {
-      "sha256": "bd70b398cf7b6b688d79ecf92e24eaee75577644b3a3cb4990e5d948e861f624",
-      "size": 218097
+    "/web-assets/apex-client-703d76e98b688c82.css": {
+      "sha256": "703d76e98b688c8262d5b17677e4688738fbf25a87829742178e7257908376b3",
+      "size": 219269
     },
-    "/web-assets/apex-client-fae595f8f55b135a.js": {
-      "sha256": "fae595f8f55b135ad28cd43b6b137f0e06dbe1f539d42c4b72b5a00df4a68c81",
-      "size": 1700379
+    "/web-assets/apex-client-d6e618a61374b1bc.js": {
+      "sha256": "d6e618a61374b1bcc1274cb04a010f8f0ab4a7e05868ede26a34a1f14cb4fb29",
+      "size": 1700856
     },
     "/web-assets/apex-rapier-v021.mjs": {
       "sha256": "02dc6a4e2fffc013bab08fbb44fa68f501d8303615e9afe4c7d89ad4eedda0d0",
@@ -201,6 +205,10 @@
     "/web-assets/match-gpu.mjs": {
       "sha256": "e24568d16bf2075358b8daaf882915321c447548188dda892c42d3914d91bbd6",
       "size": 939790
+    },
+    "/web-assets/monster-rift.mjs": {
+      "sha256": "c0cf5f457f236014c0853efd03666d22abed1ffca8d8d82b92f862b736f93fa0",
+      "size": 670436
     },
     "/web-assets/oasis-cinematic-7e415a8b09769a8e.jpg": {
       "sha256": "7e415a8b09769a8e24126cdcd59e473c82ed8f9a4698ff0640d1f111d62529dd",
