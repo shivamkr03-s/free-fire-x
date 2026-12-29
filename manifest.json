@@ -1,14 +1,14 @@
 {
-  "version": "V8.4 GPU Preview",
-  "buildId": "72849d54e309b266",
+  "version": "V8.4.1 GPU Preview",
+  "buildId": "6a35f07664e7f909",
   "files": {
     "/web-assets/apex-client-63a53c7d5279a3fb.css": {
       "sha256": "63a53c7d5279a3fb30f48faf12a96f429baf32d2dc60e188e654ee5ff05781cf",
       "size": 200634
     },
-    "/web-assets/apex-client-72849d54e309b266.js": {
-      "sha256": "72849d54e309b266ebbc01b5fd855979691a0548481700c6ca5ac34422c4c72c",
-      "size": 1651820
+    "/web-assets/apex-client-6a35f07664e7f909.js": {
+      "sha256": "6a35f07664e7f90946a18f08090c70198f2e1220d9f7e7e3419f31765a4383cf",
+      "size": 1651824
     },
     "/web-assets/apex-rapier-v021.mjs": {
       "sha256": "02dc6a4e2fffc013bab08fbb44fa68f501d8303615e9afe4c7d89ad4eedda0d0",
@@ -195,8 +195,8 @@
       "size": 188284
     },
     "/web-assets/match-gpu.mjs": {
-      "sha256": "2a3025e90684cd829d1c9e0193f74ac303371cb5431c2f40c28b5e7a0907f158",
-      "size": 938561
+      "sha256": "e24568d16bf2075358b8daaf882915321c447548188dda892c42d3914d91bbd6",
+      "size": 939790
     },
     "/web-assets/oasis-cinematic-7e415a8b09769a8e.jpg": {
       "sha256": "7e415a8b09769a8e24126cdcd59e473c82ed8f9a4698ff0640d1f111d62529dd",
