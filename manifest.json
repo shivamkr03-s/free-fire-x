@@ -1,6 +1,6 @@
 {
   "version": "V9 Hyper Realism",
-  "buildId": "189336d0fa49d4a9",
+  "buildId": "91378b93e34c52fc",
   "files": {
     "/monster-rift.html": {
       "sha256": "367b04c9a7026e12d8e41f815ead8b519e09ec8f6a1aed8a6e6b8c3c987d3890",
@@ -207,8 +207,8 @@
       "size": 188284
     },
     "/web-assets/match-gpu.mjs": {
-      "sha256": "9260f9d527cd3ac805319134957287025a9ad644b5859f2ef0093c53d4789939",
-      "size": 940140
+      "sha256": "57200c5395d874bcd7279699ea330209c29e28f043818f93279a9f713a285233",
+      "size": 940918
     },
     "/web-assets/monster-rift.mjs": {
       "sha256": "d7271d001672c7b5c55516d101879bfe992c3ec453888c0cffb311afe67f822e",
@@ -330,9 +330,9 @@
       "sha256": "c326bfb830ff43a79c6ad0d985a491c7f1d82639d50690632c07084549d50e4a",
       "size": 1368
     },
-    "/web-assets/infinity-189336d0fa49d4a9.js": {
-      "sha256": "189336d0fa49d4a920e0c4a74ecd5af19595d820dc8df0c6488b42bc3218294e",
-      "size": 1791477
+    "/web-assets/infinity-91378b93e34c52fc.js": {
+      "sha256": "91378b93e34c52fcefe9196d7861f8f1840b624c9576467d7d339b8469157e36",
+      "size": 1792185
     },
     "/web-assets/infinity-1a732c949ae49076.css": {
       "sha256": "1a732c949ae49076469f8e5341f6a1505c507ec0c4d8453ed14bc738b4ad9f91",
