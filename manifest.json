@@ -1,10 +1,10 @@
 {
-  "version": "V8 Infinity",
-  "buildId": "9c6af7df9d539f73",
+  "version": "V9 Hyper Realism",
+  "buildId": "7dca733ab0e89e13",
   "files": {
     "/monster-rift.html": {
-      "sha256": "df0da76994cc809ada46e7d2bb37d816be999eb6527208eafdeeedf16005bc78",
-      "size": 9894
+      "sha256": "367b04c9a7026e12d8e41f815ead8b519e09ec8f6a1aed8a6e6b8c3c987d3890",
+      "size": 11060
     },
     "/privacy.html": {
       "sha256": "3d21eccfe8229ef0375385dd1363223fcf8ead69e340fa97fca159201d5f568a",
@@ -211,8 +211,8 @@
       "size": 939790
     },
     "/web-assets/monster-rift.mjs": {
-      "sha256": "725270277869d822b7ece3e344190fa57bf8d3072b43e27a0f0343ddbadf9961",
-      "size": 671015
+      "sha256": "d7271d001672c7b5c55516d101879bfe992c3ec453888c0cffb311afe67f822e",
+      "size": 676175
     },
     "/web-assets/oasis-cinematic-7e415a8b09769a8e.jpg": {
       "sha256": "7e415a8b09769a8e24126cdcd59e473c82ed8f9a4698ff0640d1f111d62529dd",
@@ -311,8 +311,8 @@
       "size": 119636
     },
     "/licenses/ASSET_CREDITS.md": {
-      "sha256": "a10c78884d53a3073f0fc30fefc32f690d6d522aec6a1b0defeb2fc9393d4713",
-      "size": 26368
+      "sha256": "c8fb34264a93b6d348209f34baa2e0e4850add1e024089675a36400e033f6989",
+      "size": 27106
     },
     "/licenses/graphics-lab-three-MIT.txt": {
       "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
@@ -330,13 +330,13 @@
       "sha256": "c326bfb830ff43a79c6ad0d985a491c7f1d82639d50690632c07084549d50e4a",
       "size": 1368
     },
-    "/web-assets/infinity-9c6af7df9d539f73.js": {
-      "sha256": "9c6af7df9d539f7314c5e11de2d8a24bd95d2f651c20602acbe4c03fe4c6672f",
-      "size": 1768702
+    "/web-assets/infinity-7dca733ab0e89e13.js": {
+      "sha256": "7dca733ab0e89e1390cc53e28786e7ce78a5d485699e0dca0e28e89168a8cb4f",
+      "size": 1779507
     },
-    "/web-assets/infinity-a458eb1bc1717c99.css": {
-      "sha256": "a458eb1bc1717c998ae616cd5667dd90a05819cfe03239e78ce2d9ab5d3c2ab2",
-      "size": 222626
+    "/web-assets/infinity-df0b5e1f528df105.css": {
+      "sha256": "df0b5e1f528df105ec3896f026d6eeb6ddba025fd1301b29a2f1f4ce56bf05f7",
+      "size": 223337
     }
   },
   "offline": true
