@@ -1,10 +1,10 @@
 {
   "version": "V9 Hyper Realism",
-  "buildId": "3f4faddbac2c6f0d",
+  "buildId": "5e9bca509c6f47ca",
   "files": {
     "/monster-rift.html": {
-      "sha256": "367b04c9a7026e12d8e41f815ead8b519e09ec8f6a1aed8a6e6b8c3c987d3890",
-      "size": 11060
+      "sha256": "9f37385666abcb6547e6aa08905a27f51150a2229467795426f64ae2661ae4a9",
+      "size": 11139
     },
     "/privacy.html": {
       "sha256": "3d21eccfe8229ef0375385dd1363223fcf8ead69e340fa97fca159201d5f568a",
@@ -211,8 +211,8 @@
       "size": 940918
     },
     "/web-assets/monster-rift.mjs": {
-      "sha256": "d7271d001672c7b5c55516d101879bfe992c3ec453888c0cffb311afe67f822e",
-      "size": 676175
+      "sha256": "24f2201e2d4e0ac9d491def7150077575faa90b8ee31cf871d56344dd6440fc7",
+      "size": 677169
     },
     "/web-assets/oasis-cinematic-7e415a8b09769a8e.jpg": {
       "sha256": "7e415a8b09769a8e24126cdcd59e473c82ed8f9a4698ff0640d1f111d62529dd",
@@ -311,8 +311,8 @@
       "size": 119636
     },
     "/licenses/ASSET_CREDITS.md": {
-      "sha256": "c8fb34264a93b6d348209f34baa2e0e4850add1e024089675a36400e033f6989",
-      "size": 27106
+      "sha256": "58106bd985e4475140d8852ac5ced4de43d6b8a3c60bdb74e426b31433c22a3f",
+      "size": 27728
     },
     "/licenses/graphics-lab-three-MIT.txt": {
       "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
@@ -330,13 +330,13 @@
       "sha256": "c326bfb830ff43a79c6ad0d985a491c7f1d82639d50690632c07084549d50e4a",
       "size": 1368
     },
-    "/web-assets/infinity-3f4faddbac2c6f0d.js": {
-      "sha256": "3f4faddbac2c6f0d79bb8a58459c092a8fc8103370a908a945d367ccf41ae982",
-      "size": 1794973
+    "/web-assets/infinity-5e9bca509c6f47ca.js": {
+      "sha256": "5e9bca509c6f47cae076b653821a8edb82e8259d85babd7e81eee48e04c1569f",
+      "size": 1904097
     },
-    "/web-assets/infinity-1a732c949ae49076.css": {
-      "sha256": "1a732c949ae49076469f8e5341f6a1505c507ec0c4d8453ed14bc738b4ad9f91",
-      "size": 224384
+    "/web-assets/infinity-f1390ee915b62a0b.css": {
+      "sha256": "f1390ee915b62a0b5de446cfa601485ab6a69b2f37b07edd8e9c26a95f47f339",
+      "size": 227175
     }
   },
   "offline": true
