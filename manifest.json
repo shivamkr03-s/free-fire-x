@@ -1,6 +1,6 @@
 {
-  "version": "V8.8 Monster Rift",
-  "buildId": "d6e618a61374b1bc",
+  "version": "V8 Infinity",
+  "buildId": "9c6af7df9d539f73",
   "files": {
     "/monster-rift.html": {
       "sha256": "df0da76994cc809ada46e7d2bb37d816be999eb6527208eafdeeedf16005bc78",
@@ -10,13 +10,9 @@
       "sha256": "3d21eccfe8229ef0375385dd1363223fcf8ead69e340fa97fca159201d5f568a",
       "size": 2243
     },
-    "/web-assets/apex-client-703d76e98b688c82.css": {
-      "sha256": "703d76e98b688c8262d5b17677e4688738fbf25a87829742178e7257908376b3",
-      "size": 219269
-    },
-    "/web-assets/apex-client-d6e618a61374b1bc.js": {
-      "sha256": "d6e618a61374b1bcc1274cb04a010f8f0ab4a7e05868ede26a34a1f14cb4fb29",
-      "size": 1700856
+    "/graphics-lab.html": {
+      "sha256": "cdcb592df88e71e3a91f0747e374688a9e901c60b763e3977e69b47ff1992635",
+      "size": 2049
     },
     "/web-assets/apex-rapier-v021.mjs": {
       "sha256": "02dc6a4e2fffc013bab08fbb44fa68f501d8303615e9afe4c7d89ad4eedda0d0",
@@ -190,6 +186,14 @@
       "sha256": "a75f78d1bc021f0450b5960f7e5a7ec8c21a28fc820472a18988720aaa060ea8",
       "size": 48303
     },
+    "/web-assets/infinity-foley.mp3": {
+      "sha256": "c54785962b001123843e5f296d9880ed3138b1403d48d641c96396786d819748",
+      "size": 121004
+    },
+    "/web-assets/infinity-theme.mp3": {
+      "sha256": "d8a87d724bacc81dad379f3c612bbc672c026d495510f3ce1d9e0a362ea5de9f",
+      "size": 505094
+    },
     "/web-assets/landmark-shop-de2f1e0804219919.glb": {
       "sha256": "de2f1e0804219919f9d3aa8069cfdf6d1ec3d9bd870c255ebe48011e072aebc9",
       "size": 877592
@@ -305,6 +309,34 @@
     "/web-assets/vehicle-pickup-small-d5397670f6691b2b.glb": {
       "sha256": "d5397670f6691b2bd58b19bc569b8ed799d2824f7eb66769ce313adb30d76a5f",
       "size": 119636
+    },
+    "/licenses/ASSET_CREDITS.md": {
+      "sha256": "a10c78884d53a3073f0fc30fefc32f690d6d522aec6a1b0defeb2fc9393d4713",
+      "size": 26368
+    },
+    "/licenses/graphics-lab-three-MIT.txt": {
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+      "size": 1081
+    },
+    "/licenses/field-operator-MIT.txt": {
+      "sha256": "17474e386e0b9e1a700cc3d06b2b0882a2c376d9c6b49c7f8274409b8f8d2352",
+      "size": 1066
+    },
+    "/licenses/rapier-license.txt": {
+      "sha256": "4c05555705e3efde601fb1252ae48f1d63992af8a8fb8947745b7fa834e8f519",
+      "size": 11343
+    },
+    "/licenses/HORSE87-CREDITS.md": {
+      "sha256": "c326bfb830ff43a79c6ad0d985a491c7f1d82639d50690632c07084549d50e4a",
+      "size": 1368
+    },
+    "/web-assets/infinity-9c6af7df9d539f73.js": {
+      "sha256": "9c6af7df9d539f7314c5e11de2d8a24bd95d2f651c20602acbe4c03fe4c6672f",
+      "size": 1768702
+    },
+    "/web-assets/infinity-a458eb1bc1717c99.css": {
+      "sha256": "a458eb1bc1717c998ae616cd5667dd90a05819cfe03239e78ce2d9ab5d3c2ab2",
+      "size": 222626
     }
   },
   "offline": true
