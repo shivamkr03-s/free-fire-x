@@ -3,12 +3,12 @@
   "buildId": "cfebcc102cace86d",
   "files": {
     "/monster-rift.html": {
-      "sha256": "ac5562eb7bd6a48ff4326c28016f2d0d5609f4c816d88c5965dfc7874a88840c",
-      "size": 19666
+      "sha256": "7e541ebaede65fdf02399a8d6c809339e82403bdbd722243ea7e91b326abdea2",
+      "size": 21168
     },
     "/challenge.html": {
-      "sha256": "4ec7c3a23f578df8e6f9f89ad708b51fa2bbffd74571d57d87670a1903426256",
-      "size": 22898
+      "sha256": "b6cd257f3285cee535c0fccddcdbf3bfeb8b1532d4692c36420ec7c16c4969f3",
+      "size": 24397
     },
     "/privacy.html": {
       "sha256": "3d21eccfe8229ef0375385dd1363223fcf8ead69e340fa97fca159201d5f568a",
@@ -215,8 +215,8 @@
       "size": 940918
     },
     "/web-assets/monster-rift.mjs": {
-      "sha256": "c5399b2201105c7f3d7e6a98f075043de6c967463c668920abe3973338696dd0",
-      "size": 719434
+      "sha256": "005939b75590372b447c607eff48728bca009d4997d4b860b642854d09920f98",
+      "size": 725825
     },
     "/web-assets/oasis-cinematic-7e415a8b09769a8e.jpg": {
       "sha256": "7e415a8b09769a8e24126cdcd59e473c82ed8f9a4698ff0640d1f111d62529dd",
@@ -282,6 +282,14 @@
       "sha256": "5b154147c6fc70d4ec11f893b95701b74b10d7bea78d0c72fab3d72232fa255a",
       "size": 156936
     },
+    "/web-assets/rift-premiere-sword.glb": {
+      "sha256": "d4bff226b7ed7b234e5d5e5412db64f4b52862b8fad294d6f58b509898235705",
+      "size": 56496
+    },
+    "/web-assets/rift-premiere-wall.glb": {
+      "sha256": "1880f1ac06c423bccba5110d1c17e86aeb54ab8bb490d1f7a75fec8938fe34f4",
+      "size": 49840
+    },
     "/web-assets/sash.jpg": {
       "sha256": "0579575824e6902a26d460cb2263da0d419c19254b6e231f702c508a0f5e9b09",
       "size": 122169
@@ -315,8 +323,8 @@
       "size": 119636
     },
     "/licenses/ASSET_CREDITS.md": {
-      "sha256": "48b1b24c9ce5f614477b2b26c014b81db5c670f90787915ce9765991dc535601",
-      "size": 28137
+      "sha256": "2b86070d43a936a67bb55db1f2aa9c828eaed7a529eff24dc2c1ea45cbe51225",
+      "size": 28621
     },
     "/licenses/graphics-lab-three-MIT.txt": {
       "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
