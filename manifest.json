@@ -6,6 +6,10 @@
       "sha256": "9f37385666abcb6547e6aa08905a27f51150a2229467795426f64ae2661ae4a9",
       "size": 11139
     },
+    "/challenge.html": {
+      "sha256": "598d2422432dcfa085acff9021b2463c2311655799405a96181fcfa89d6e54b5",
+      "size": 14249
+    },
     "/privacy.html": {
       "sha256": "3d21eccfe8229ef0375385dd1363223fcf8ead69e340fa97fca159201d5f568a",
       "size": 2243
@@ -273,6 +277,10 @@
     "/web-assets/rail-track-5b154147c6fc70d4.glb": {
       "sha256": "5b154147c6fc70d4ec11f893b95701b74b10d7bea78d0c72fab3d72232fa255a",
       "size": 156936
+    },
+    "/web-assets/rift-gauntlet.mjs": {
+      "sha256": "eb7f1a6904a9b46cacfbed1f89b64f592bd75791724e295f0402209ef7e89c8d",
+      "size": 683335
     },
     "/web-assets/sash.jpg": {
       "sha256": "0579575824e6902a26d460cb2263da0d419c19254b6e231f702c508a0f5e9b09",
