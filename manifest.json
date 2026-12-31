@@ -1,14 +1,14 @@
 {
   "version": "V9 Hyper Realism",
-  "buildId": "cfebcc102cace86d",
+  "buildId": "29e203d6c9a8e43d",
   "files": {
     "/monster-rift.html": {
-      "sha256": "7e541ebaede65fdf02399a8d6c809339e82403bdbd722243ea7e91b326abdea2",
-      "size": 21168
+      "sha256": "40a9a13d6b7e3013402ebad3c15f1b146f6b418f0bce3be274d96c498fd8b011",
+      "size": 21974
     },
     "/challenge.html": {
-      "sha256": "b6cd257f3285cee535c0fccddcdbf3bfeb8b1532d4692c36420ec7c16c4969f3",
-      "size": 24397
+      "sha256": "d3f5abfe2125c0b0ae381d62e9119c54c76fb840ecb842843bd9e9ec84103e2a",
+      "size": 25203
     },
     "/privacy.html": {
       "sha256": "3d21eccfe8229ef0375385dd1363223fcf8ead69e340fa97fca159201d5f568a",
@@ -215,8 +215,8 @@
       "size": 940918
     },
     "/web-assets/monster-rift.mjs": {
-      "sha256": "005939b75590372b447c607eff48728bca009d4997d4b860b642854d09920f98",
-      "size": 725825
+      "sha256": "201cf330b7cb98fde8ee29b976157fdf0ea533970e7e38dfe34533dbcd604f20",
+      "size": 730978
     },
     "/web-assets/oasis-cinematic-7e415a8b09769a8e.jpg": {
       "sha256": "7e415a8b09769a8e24126cdcd59e473c82ed8f9a4698ff0640d1f111d62529dd",
@@ -302,6 +302,10 @@
       "sha256": "dcde4480fd3eaf1d97ab019985c4d8cf2efd2c40de3add0b4d97eb3e9bd64d63",
       "size": 100860
     },
+    "/web-assets/sonata-crest.webp": {
+      "sha256": "fcb33b437cbb7f9a99c191b4063afb46eb6f97b6e3fdf2a3fb7285ba0748f5ba",
+      "size": 19148
+    },
     "/web-assets/transport-aircraft-dac30a7a93e170df.glb": {
       "sha256": "dac30a7a93e170df41839b089dfdf06270afcc9d05a81ad2363f4a001a38a51a",
       "size": 807276
@@ -323,8 +327,8 @@
       "size": 119636
     },
     "/licenses/ASSET_CREDITS.md": {
-      "sha256": "2b86070d43a936a67bb55db1f2aa9c828eaed7a529eff24dc2c1ea45cbe51225",
-      "size": 28621
+      "sha256": "28e71e480f2727bdd77203bc6b5a471ee710159a1cec1272a683ca7284b6ae1a",
+      "size": 29281
     },
     "/licenses/graphics-lab-three-MIT.txt": {
       "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
@@ -342,13 +346,13 @@
       "sha256": "c326bfb830ff43a79c6ad0d985a491c7f1d82639d50690632c07084549d50e4a",
       "size": 1368
     },
-    "/web-assets/infinity-cfebcc102cace86d.js": {
-      "sha256": "cfebcc102cace86d86211cc0a5954d3f5660c1932435364d83c072030421d7f7",
-      "size": 1907421
+    "/web-assets/infinity-29e203d6c9a8e43d.js": {
+      "sha256": "29e203d6c9a8e43d5111aec6ed55f15ea47e04c295a060df21653df0bdc0ed68",
+      "size": 1914369
     },
-    "/web-assets/infinity-a7d84dbc50b442b8.css": {
-      "sha256": "a7d84dbc50b442b8446b922e54c9ede5ab96428c34e1fcc58715b96f0a96a034",
-      "size": 229510
+    "/web-assets/infinity-6fc0f791ef64a53c.css": {
+      "sha256": "6fc0f791ef64a53c27069a32ed5f3b8cf1d31ea15e270fa27be3c62c81a548fe",
+      "size": 230781
     }
   },
   "offline": true
