@@ -3,12 +3,12 @@
   "buildId": "5e9bca509c6f47ca",
   "files": {
     "/monster-rift.html": {
-      "sha256": "9f37385666abcb6547e6aa08905a27f51150a2229467795426f64ae2661ae4a9",
-      "size": 11139
+      "sha256": "ac5562eb7bd6a48ff4326c28016f2d0d5609f4c816d88c5965dfc7874a88840c",
+      "size": 19666
     },
     "/challenge.html": {
-      "sha256": "598d2422432dcfa085acff9021b2463c2311655799405a96181fcfa89d6e54b5",
-      "size": 14249
+      "sha256": "86739a670e90f98d7d97e06890bdcbe72b71cb46e6e8c6c1f3edf32190cee9c6",
+      "size": 19635
     },
     "/privacy.html": {
       "sha256": "3d21eccfe8229ef0375385dd1363223fcf8ead69e340fa97fca159201d5f568a",
@@ -215,8 +215,8 @@
       "size": 940918
     },
     "/web-assets/monster-rift.mjs": {
-      "sha256": "24f2201e2d4e0ac9d491def7150077575faa90b8ee31cf871d56344dd6440fc7",
-      "size": 677169
+      "sha256": "8d0e5cd0108d8682c29a283b92d7a97307b88634a51f0d3c06eec776a2e07cea",
+      "size": 718888
     },
     "/web-assets/oasis-cinematic-7e415a8b09769a8e.jpg": {
       "sha256": "7e415a8b09769a8e24126cdcd59e473c82ed8f9a4698ff0640d1f111d62529dd",
