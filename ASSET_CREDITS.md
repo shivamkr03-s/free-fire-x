@@ -119,3 +119,20 @@ Original Blender 4.3 Python-authored cosmetic graphite/ceramic vest: tools/forge
 
 ## V8.8 Monster Rift
 Reuses the already credited Apex Fire original field operator, Poly Haven CC0 Red Sandstone Wall maps and Rock Face 02 scenery. All new arena geometry, elemental monsters, spell visuals and gameplay logic are original code. The standalone Three.js 0.187.0 MIT bundle uses the existing `graphics-lab-three-MIT.txt` notice. See `MONSTER-RIFT-RELEASE.md` for exact paths, credits and limitations.
+
+## V8 Infinity additions
+
+- The hangar, fjord, coast dressing, supply plane, radar, map marks, foliage, building variation, animated vehicles, parachutes, impacts and crate effects are original procedural game geometry, drawings and code. They reuse the project's materials and the licensed assets listed above. See `field-operator-MIT.txt`, `graphics-lab-three-MIT.txt`, `HORSE87-CREDITS.md` and `rapier-license.txt`. These V8 builds retain the project's stylized alternate operators.
+- `web-assets/infinity-theme.mp3` and `web-assets/infinity-foley.mp3` are original generated instrumental music and sound design made with OpenAI Sound for this project, converted to MP3. No external tracks were sampled. These files are distinct from the MIT and CC0 resources. Use is subject to applicable service terms.
+- The earlier release notes are historical. The shipped client starts with the existing production JavaScript, CSS and GLB files in `web-assets`. The asset manifest lists the actual shipped paths. Some older art source projects and authoring scripts referenced above are outside the packaged release. Prior ownership and clearances beyond supplied notices have not been independently audited.
+
+## V9 Hyper Realism field release
+
+The material and eye animation work reuses the existing licensed field meshes above. The original trail mount saddle, tack, rein controls, motion blending, footfall synthesis, rider pose and spawn code adapt the same credited Quaternius CC0 horse. Existing wildlife still uses the original patrols. The new local ride uses the Idle and Walk clips with speed and saddle animation. There is no separate captured gallop. The five Monster Rift surroundings, instanced perimeter geometry, barrier and counter effects, and spatialized ability cues were created for this update. The V9 changes add no external art or music. Historical notes about wildlife and earlier engines apply to the indicated releases.
+
+## V9.7 Meridian
+
+The new reservoir and fan palm are original geometry built in Blender 4.3.2 from tools/meridian_blender.py. The editable source is Meridian.blend. The game reads its generated compact mesh stream from meridianMesh.js. The respirator, hangar lighting, signal smoke texture and courtyard marks are original geometry and shaders. Gallery preview uses the same licensed tactical rigs listed above. New content is part of this project. Original third-party notices still apply. Reference screenshots are not shipped as textures or scenes. No external game data or soundtracks have been added in this update.
+
+## V9.8 Premiere
+Original AI-generated key art `web-assets/premiere-aef669a0728090b3.webp` (not an actual gameplay frame) created for this Apex Fire project; no third-party image or protected character design added. Opening falls back to this illustration if the live rig is unavailable. The 3D gallery geometry and lighting improvements are original local procedural code. No new music or downloaded model.

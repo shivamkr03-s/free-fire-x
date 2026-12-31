@@ -1,14 +1,14 @@
 {
   "version": "V9 Hyper Realism",
-  "buildId": "5e9bca509c6f47ca",
+  "buildId": "cfebcc102cace86d",
   "files": {
     "/monster-rift.html": {
       "sha256": "ac5562eb7bd6a48ff4326c28016f2d0d5609f4c816d88c5965dfc7874a88840c",
       "size": 19666
     },
     "/challenge.html": {
-      "sha256": "86739a670e90f98d7d97e06890bdcbe72b71cb46e6e8c6c1f3edf32190cee9c6",
-      "size": 19635
+      "sha256": "4ec7c3a23f578df8e6f9f89ad708b51fa2bbffd74571d57d87670a1903426256",
+      "size": 22898
     },
     "/privacy.html": {
       "sha256": "3d21eccfe8229ef0375385dd1363223fcf8ead69e340fa97fca159201d5f568a",
@@ -215,8 +215,8 @@
       "size": 940918
     },
     "/web-assets/monster-rift.mjs": {
-      "sha256": "8d0e5cd0108d8682c29a283b92d7a97307b88634a51f0d3c06eec776a2e07cea",
-      "size": 718888
+      "sha256": "c5399b2201105c7f3d7e6a98f075043de6c967463c668920abe3973338696dd0",
+      "size": 719434
     },
     "/web-assets/oasis-cinematic-7e415a8b09769a8e.jpg": {
       "sha256": "7e415a8b09769a8e24126cdcd59e473c82ed8f9a4698ff0640d1f111d62529dd",
@@ -266,6 +266,10 @@
       "sha256": "07c3fe85b3ed8e657278b58717af1c870fea5a72f6c3977068f84fa0149f0e57",
       "size": 1151316
     },
+    "/web-assets/premiere-aef669a0728090b3.webp": {
+      "sha256": "aef669a0728090b3bd8ac7dfb74bd7fc34629e51cbbaa2a213253580a263528a",
+      "size": 216954
+    },
     "/web-assets/quaternius-horse87-00433d6a01df850e.glb": {
       "sha256": "00433d6a01df850e975d7dccda9641a970c87bd16773cb9aa1a4f333502dd37b",
       "size": 388132
@@ -278,10 +282,6 @@
       "sha256": "5b154147c6fc70d4ec11f893b95701b74b10d7bea78d0c72fab3d72232fa255a",
       "size": 156936
     },
-    "/web-assets/rift-gauntlet.mjs": {
-      "sha256": "eb7f1a6904a9b46cacfbed1f89b64f592bd75791724e295f0402209ef7e89c8d",
-      "size": 683335
-    },
     "/web-assets/sash.jpg": {
       "sha256": "0579575824e6902a26d460cb2263da0d419c19254b6e231f702c508a0f5e9b09",
       "size": 122169
@@ -293,10 +293,6 @@
     "/web-assets/solar-farm-panel-dcde4480fd3eaf1d.glb": {
       "sha256": "dcde4480fd3eaf1d97ab019985c4d8cf2efd2c40de3add0b4d97eb3e9bd64d63",
       "size": 100860
-    },
-    "/web-assets/stormlight-title-7e134dfe641b10d8.webp": {
-      "sha256": "7e134dfe641b10d8de084b1785874a1e3f08df9a7048de736a326545221bb7f3",
-      "size": 138820
     },
     "/web-assets/transport-aircraft-dac30a7a93e170df.glb": {
       "sha256": "dac30a7a93e170df41839b089dfdf06270afcc9d05a81ad2363f4a001a38a51a",
@@ -319,8 +315,8 @@
       "size": 119636
     },
     "/licenses/ASSET_CREDITS.md": {
-      "sha256": "58106bd985e4475140d8852ac5ced4de43d6b8a3c60bdb74e426b31433c22a3f",
-      "size": 27728
+      "sha256": "48b1b24c9ce5f614477b2b26c014b81db5c670f90787915ce9765991dc535601",
+      "size": 28137
     },
     "/licenses/graphics-lab-three-MIT.txt": {
       "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
@@ -338,13 +334,13 @@
       "sha256": "c326bfb830ff43a79c6ad0d985a491c7f1d82639d50690632c07084549d50e4a",
       "size": 1368
     },
-    "/web-assets/infinity-5e9bca509c6f47ca.js": {
-      "sha256": "5e9bca509c6f47cae076b653821a8edb82e8259d85babd7e81eee48e04c1569f",
-      "size": 1904097
+    "/web-assets/infinity-cfebcc102cace86d.js": {
+      "sha256": "cfebcc102cace86d86211cc0a5954d3f5660c1932435364d83c072030421d7f7",
+      "size": 1907421
     },
-    "/web-assets/infinity-f1390ee915b62a0b.css": {
-      "sha256": "f1390ee915b62a0b5de446cfa601485ab6a69b2f37b07edd8e9c26a95f47f339",
-      "size": 227175
+    "/web-assets/infinity-a7d84dbc50b442b8.css": {
+      "sha256": "a7d84dbc50b442b8446b922e54c9ede5ab96428c34e1fcc58715b96f0a96a034",
+      "size": 229510
     }
   },
   "offline": true
