@@ -1,6 +1,6 @@
 {
   "version": "V9 Hyper Realism",
-  "buildId": "594dc4546a3a353f",
+  "buildId": "c9c2f41f4515e218",
   "files": {
     "/monster-rift.html": {
       "sha256": "c430527ccf7e77c80771703cf8ac980f4fa2bc69fa1b39573db1333805b40ad2",
@@ -351,8 +351,8 @@
       "size": 233315
     },
     "/web-assets/rift-flight.mjs": {
-      "sha256": "882c72ef3b3c30ba6adf86f5dd59122d030304c8f34ab13fef6a67415c51217c",
-      "size": 744807
+      "sha256": "91ca6afa1fa2f08784e0395793fd6ed98a6b8e8d8ca937b649d6e24b4bbd9d22",
+      "size": 747330
     },
     "/web-assets/rift-pinions.glb": {
       "sha256": "adeb5d319874d21faaa09e3fe0c85fb66097f2cb41686233e0165f80fa426eb6",
@@ -362,9 +362,13 @@
       "sha256": "d10eac6ad92fb9c8c8ce3f0b26ff7c4e6fa1a842f7e13e5057ecb98e5d45fe05",
       "size": 826608
     },
-    "/web-assets/infinity-594dc4546a3a353f.js": {
-      "sha256": "594dc4546a3a353f617e26b5c94c39b476cb9b7a129ef03a735a8befb80aea1d",
-      "size": 1921896
+    "/web-assets/kestrel-v1.glb": {
+      "sha256": "d513a591fecfacceffda6560767e544462bba852e1d7dfe3ee6ce6efe95e0ec4",
+      "size": 614120
+    },
+    "/web-assets/infinity-c9c2f41f4515e218.js": {
+      "sha256": "c9c2f41f4515e218ccd46948f2b12f0208d3d8e0d2a85a8869083c95eff4f2dd",
+      "size": 1930611
     }
   },
   "offline": true
