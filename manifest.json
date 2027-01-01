@@ -1,6 +1,6 @@
 {
   "version": "V9 Hyper Realism",
-  "buildId": "c9c2f41f4515e218",
+  "buildId": "d737d7c1f3cc544c",
   "files": {
     "/monster-rift.html": {
       "sha256": "c430527ccf7e77c80771703cf8ac980f4fa2bc69fa1b39573db1333805b40ad2",
@@ -351,8 +351,8 @@
       "size": 233315
     },
     "/web-assets/rift-flight.mjs": {
-      "sha256": "91ca6afa1fa2f08784e0395793fd6ed98a6b8e8d8ca937b649d6e24b4bbd9d22",
-      "size": 747330
+      "sha256": "5e9b25737258e70437a72eeb490a6fd5fdd94e9905f5139fa9ff43d983394da4",
+      "size": 748318
     },
     "/web-assets/rift-pinions.glb": {
       "sha256": "adeb5d319874d21faaa09e3fe0c85fb66097f2cb41686233e0165f80fa426eb6",
@@ -362,13 +362,17 @@
       "sha256": "d10eac6ad92fb9c8c8ce3f0b26ff7c4e6fa1a842f7e13e5057ecb98e5d45fe05",
       "size": 826608
     },
+    "/web-assets/field-foley-v1.wav": {
+      "sha256": "c96b5b9e1ca882821178c906f2ec964b3be4efdf9e52d720598cfb550b16a34d",
+      "size": 195884
+    },
     "/web-assets/kestrel-v1.glb": {
       "sha256": "d513a591fecfacceffda6560767e544462bba852e1d7dfe3ee6ce6efe95e0ec4",
       "size": 614120
     },
-    "/web-assets/infinity-c9c2f41f4515e218.js": {
-      "sha256": "c9c2f41f4515e218ccd46948f2b12f0208d3d8e0d2a85a8869083c95eff4f2dd",
-      "size": 1930611
+    "/web-assets/infinity-d737d7c1f3cc544c.js": {
+      "sha256": "d737d7c1f3cc544c2e0d65887a2a326cf363a944ebfed289a88fe2a4584d1015",
+      "size": 1933790
     }
   },
   "offline": true
