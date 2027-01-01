@@ -1,6 +1,6 @@
 {
   "version": "V9 Hyper Realism",
-  "buildId": "6c294304c2eeb542",
+  "buildId": "c88ebdc9373e126d",
   "files": {
     "/monster-rift.html": {
       "sha256": "c430527ccf7e77c80771703cf8ac980f4fa2bc69fa1b39573db1333805b40ad2",
@@ -362,9 +362,9 @@
       "sha256": "d10eac6ad92fb9c8c8ce3f0b26ff7c4e6fa1a842f7e13e5057ecb98e5d45fe05",
       "size": 826608
     },
-    "/web-assets/infinity-6c294304c2eeb542.js": {
-      "sha256": "6c294304c2eeb542d82489c63fac36e60f0dacbc490bed1e6c822545d5f1dccd",
-      "size": 1921844
+    "/web-assets/infinity-c88ebdc9373e126d.js": {
+      "sha256": "c88ebdc9373e126d6cec043648de1788411ad0f232e6926fcd260e73011125fc",
+      "size": 1921545
     }
   },
   "offline": true
