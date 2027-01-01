@@ -3,8 +3,8 @@
   "buildId": "7ac53a95edf52b3d",
   "files": {
     "/monster-rift.html": {
-      "sha256": "5d02275362338b4826ceae1448daeced4d69ac64071b1b0496d71bf7be7595ad",
-      "size": 22131
+      "sha256": "c430527ccf7e77c80771703cf8ac980f4fa2bc69fa1b39573db1333805b40ad2",
+      "size": 25167
     },
     "/challenge.html": {
       "sha256": "7d66b11fffda509ae5dc54528a33a90d041b37ed086b4f95d4aa81bf40d7c605",
@@ -353,6 +353,18 @@
     "/web-assets/infinity-8aa993aafd5f9e51.css": {
       "sha256": "8aa993aafd5f9e51081e04012fb10b422794b063af3daf8d93fee0ed2a0b80ef",
       "size": 233315
+    },
+    "/web-assets/rift-flight.mjs": {
+      "sha256": "882c72ef3b3c30ba6adf86f5dd59122d030304c8f34ab13fef6a67415c51217c",
+      "size": 744807
+    },
+    "/web-assets/rift-pinions.glb": {
+      "sha256": "adeb5d319874d21faaa09e3fe0c85fb66097f2cb41686233e0165f80fa426eb6",
+      "size": 495068
+    },
+    "/web-assets/rift-drake.glb": {
+      "sha256": "d10eac6ad92fb9c8c8ce3f0b26ff7c4e6fa1a842f7e13e5057ecb98e5d45fe05",
+      "size": 826608
     }
   },
   "offline": true
